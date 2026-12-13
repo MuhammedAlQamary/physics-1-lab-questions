@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Labs Question Bank</title>
+<meta name="claude:search" content="A question bank website for a physics practical lab exam covering five experiments: measuring instruments, Hooke's law, the simple pendulum, capacitors and dielectric constant, and viscosity. A home page links to each experiment, where questions with answers are grouped by category and difficulty with marks. A student exam view draws random balanced exams, and answers stay hidden until a TA code is entered. A language switch shows Arabic only, English only, or Arabic with English scientific terms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+body{color-scheme:light;--bg:#f4f6f8;--panel:#ffffff;--ink:#2d3640;--soft:#66727f;--line:#dfe5eb;--band:#e7eef3;--bink:#2d3640;--bsoft:#56636f;--bline:#c9d6df;--chip:#ffffffb3;--acc:#44708a;--aink:#ffffff;--accs:#e8f0f5;--ans:#f3f7f9;--ico:#5b7487;--e:#3d775a;--m:#83652b;--h:#7a659e;--err:#9a5a2b}
+body.dark{color-scheme:dark;--bg:#0d1117;--panel:#161b22;--ink:#f5f7fa;--soft:#c9d1d9;--line:#3d4652;--band:#010409;--bink:#ffffff;--bsoft:#d0d7de;--bline:#58606a;--chip:#ffffff14;--acc:#58a6ff;--aink:#0d1117;--accs:#16304d;--ans:#0f1f33;--ico:#9ecbff;--e:#56d364;--m:#f2cc60;--h:#d2a8ff;--err:#ffb86b}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.7 "IBM Plex Sans Arabic","Red Hat Text","Segoe UI",Tahoma,Arial,sans-serif;overflow-x:clip}
+:root[lang=en] body{font-family:"Red Hat Text","Segoe UI",Arial,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:"Red Hat Display","IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+header{background:var(--band);color:var(--bink);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--bline)}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:10px;direction:ltr}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ico-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--bline);background:var(--chip);color:var(--bink);display:inline-grid;place-items:center;cursor:pointer;padding:0}
+.ico-btn svg{width:22px;height:22px}
+.out{font:inherit;font-size:15px;min-height:44px;padding:4px 14px;border-radius:12px;border:1px solid var(--bline);background:var(--chip);color:var(--bink);cursor:pointer}
+.role{font-size:13px;color:var(--bsoft);margin-inline-start:6px}
+.entry{min-height:calc(100vh - 66px);background:var(--band);color:var(--bink);display:grid;place-items:center;padding:32px max(16px,4vw)}
+.entry .box{max-width:720px;width:100%;text-align:center}
+.entry h1{font-size:clamp(32px,5vw,50px)}
+.entry p{color:var(--bsoft);margin:12px 0 26px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.who button{font:inherit;background:var(--panel);color:var(--ink);border:1.5px solid var(--line);border-radius:18px;padding:22px 18px;cursor:pointer;display:grid;gap:8px;justify-items:center;text-align:center}
+.who button:hover{border-color:var(--acc)}
+.who svg{width:56px;height:56px;color:var(--acc)}
+.who b{font-size:22px;font-family:"Red Hat Display","IBM Plex Sans Arabic",sans-serif}
+.who span{color:var(--soft);font-size:15px}
+.brand{direction:inherit;color:var(--bink);text-decoration:none;font-weight:700;font-size:17px;display:flex;gap:10px;align-items:center}
+.brand svg{flex:none}
+.brand circle{fill:var(--acc)}.brand path{stroke:var(--aink)}.brand .dot{fill:var(--aink)}
+.seg{display:flex;flex-wrap:wrap;background:var(--chip);border:1px solid var(--bline);border-radius:12px;padding:4px;gap:4px}
+.seg button{font:inherit;font-size:15px;border:0;background:none;color:var(--bink);min-height:40px;padding:4px 12px;border-radius:9px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--aink);font-weight:600}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hn{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.hn a,.hn button{font:inherit;font-size:15px;color:var(--bink);text-decoration:none;border:1.5px solid var(--bline);background:var(--chip);border-radius:10px;min-height:40px;padding:4px 12px;cursor:pointer;display:inline-flex;align-items:center}
+.hn button.on{background:var(--acc);border-color:var(--acc);color:var(--aink)}
+.hero{background:var(--band);color:var(--bink);padding-block:clamp(28px,5vw,56px) clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(32px,5vw,50px)}
+.hero p{color:var(--bsoft);max-width:62ch;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-top:-44px;padding-bottom:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;box-shadow:0 6px 18px #1f2d3a14;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card svg{width:100%;height:auto;max-height:120px;color:var(--ico)}
+svg [fill="#e0115f"]{fill:var(--acc)}svg [stroke="#e0115f"]{stroke:var(--acc)}
+.card h2{font-size:20px}
+.card small{color:var(--soft);font-size:14px}
+.card .go{margin-top:auto;color:var(--acc);font-weight:600;font-size:15px}
+.scale{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600;background:var(--chip);border:1px solid var(--bline);color:var(--bink)}
+.ph{background:var(--band);color:var(--bink);padding-block:24px 28px}
+.ph h1{font-size:clamp(28px,4.5vw,44px);display:flex;gap:14px;align-items:center}
+.ph h1 svg{flex:none;width:72px;height:54px;color:var(--ico)}
+.back{color:var(--bsoft);font-size:15px;text-decoration:none;display:inline-block;margin-bottom:10px}
+.ph .intro p{color:var(--bsoft);margin:10px 0 0;max-width:75ch}
+.ph .intro strong{color:var(--bink)}
+.jump{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:thin}
+.jump button{flex:none;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;min-height:40px;padding:4px 14px;cursor:pointer}
+section.cat{margin:26px 0}
+section.cat>h2{font-size:clamp(22px,3vw,28px);padding-bottom:8px;border-bottom:3px solid var(--acc);margin-bottom:6px}
+.note{color:var(--soft);font-size:15px;margin:6px 0 12px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0;break-inside:avoid}
+.qh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.qn{font-weight:700;font-family:"Red Hat Display",sans-serif;font-size:18px}
+.lv{font-size:13px;font-weight:600;border-radius:999px;padding:1px 10px;border:1.5px solid currentColor}
+.lv.easy{color:var(--e)}.lv.medium{color:var(--m)}.lv.hard{color:var(--h)}
+.mk{font-size:13px;color:var(--soft)}
+.qt{margin:0}
+.a{margin-top:10px;background:var(--ans);border-inline-start:4px solid var(--acc);border-radius:8px;padding:10px 12px}
+.a b.al{color:var(--acc);display:block;font-size:14px}
+.f{font-family:"Cambria Math","Segoe UI",Arial,sans-serif;white-space:nowrap;unicode-bidi:isolate}
+.t{font-family:"Red Hat Text","Segoe UI",Arial,sans-serif;font-size:.9em;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--panel);color:var(--ink);border-radius:10px;overflow:hidden;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:center}
+th{background:var(--accs)}
+.data{margin-top:18px}
+.data h3{font-size:17px;margin-bottom:8px;color:var(--bink)}
+.sum h2{font-size:24px;margin:30px 0 10px}
+.sum tfoot td{font-weight:700}
+.sum td button.fc{font:inherit;font-weight:inherit;color:var(--acc);background:none;border:0;border-radius:8px;min-width:40px;min-height:36px;padding:2px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.sum td button.fc:hover,.sum td button.fc:focus-visible{background:var(--accs)}
+.sum td button.fc.on{background:var(--acc);color:var(--aink);text-decoration:none}
+.fl{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin:16px 0 0;display:grid;gap:8px;scroll-margin-top:80px}
+.fr{display:flex;gap:10px;align-items:center}
+.frl{flex:none;width:72px;font-size:14px;font-weight:700;color:var(--soft)}
+.frc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0}
+.chip{flex:none;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;min-height:38px;padding:4px 13px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--aink);font-weight:600}
+.chip.sl{color:var(--acc);border-style:dashed;font-weight:600}
+.eb{margin:30px 0}
+.eh{display:flex;align-items:center;gap:12px;font-size:clamp(22px,3vw,28px);padding:10px 0;border-bottom:3px solid var(--acc)}
+.eh svg{flex:none;width:56px;height:36px;color:var(--ico)}
+.eh a{color:inherit;text-decoration:none}
+.eb section.cat{margin:16px 0}
+.ch{font-size:19px;color:var(--acc);margin:14px 0 4px}
+.psub{color:var(--bsoft);margin:10px 0 0;max-width:75ch}
+@media(max-width:560px){.fr{flex-direction:column;align-items:stretch;gap:4px}.frl{width:auto}}
+.fhint{margin:0;font-size:13px;color:var(--soft)}
+.fbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--accs);border:1.5px solid var(--acc);border-radius:12px;padding:8px 12px;margin:0;scroll-margin-top:80px}
+.fbar b{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0 48px}
+.pn a{color:var(--acc);font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.lock{background:var(--accs);border-radius:10px;padding:10px 14px;margin:16px 0 0;font-size:15px}
+dialog{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--panel);color:var(--ink);width:min(92vw,400px)}
+dialog::backdrop{background:#0d1117b3}
+dialog h2{font-size:22px;margin-bottom:10px}
+textarea{font:inherit;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);width:100%;min-height:90px;resize:vertical}
+.qtools{margin-inline-start:auto;display:flex;gap:6px}
+.mini{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;min-height:32px;padding:2px 10px;cursor:pointer}
+.mini:hover{border-color:var(--acc)}
+.form{display:grid;gap:14px;max-width:820px;padding:20px 0 48px}
+.form label{display:grid;gap:6px;font-weight:600}
+.form .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.form .hint{font-weight:400;color:var(--soft);font-size:14px;margin:0}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:4px;font-size:15px}
+.rules li.ok{color:var(--e)}.rules li.no{color:var(--soft)}
+.msg{border-radius:10px;padding:10px 14px;margin:0;font-size:15px}
+.msg.ok{background:var(--accs)}.msg.bad{background:var(--accs);color:var(--err);font-weight:600}
+.box.wide{max-width:640px;text-align:start}
+input,select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);width:100%}
+.btn{font:inherit;font-size:16px;font-weight:600;min-height:44px;padding:6px 18px;border-radius:10px;border:0;background:var(--acc);color:var(--aink);cursor:pointer}
+.btn.ghost{background:var(--panel);color:var(--ink);border:1.5px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.err{color:var(--err);font-size:15px;min-height:1.5em;margin:8px 0 0}
+.setup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:18px;align-items:end}
+.setup label{display:grid;gap:4px;font-size:15px;color:var(--bsoft)}
+.paper{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:22px 0}
+.ph2{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--line);padding-bottom:10px}
+.ph2 h2{font-size:24px}
+.code{font-family:"Red Hat Display",sans-serif;font-weight:700;color:var(--acc);direction:ltr;unicode-bidi:isolate}
+.bal{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.bal span{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.tag{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:1px 10px}
+.paper .q{border:0;border-bottom:1px solid var(--line);border-radius:0;margin:0;padding:14px 0}
+.paper .q:last-child{border-bottom:0}
+.ta{font:inherit;font-size:13px;background:none;border:0;color:var(--soft);opacity:.7;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline dotted}
+.ta.on{color:var(--acc);opacity:1}
+footer{padding:8px 0 24px}
+.xd{margin:14px 0 6px}.xd h3{font-size:16px;margin-bottom:6px}
+.xb{grid-column:1/-1;background:var(--accs);border:1.5px solid var(--acc);border-radius:16px;padding:18px;margin:0;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.xb h2{font-size:24px}.xb p{margin:4px 0 0;color:var(--soft)}
+.xb a{text-decoration:none;display:inline-flex;align-items:center}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+@media print{header,.jump,.fl,.pn,.setup,.noprint{display:none}.ph,.hero{background:none;color:#000}.ph *{color:#000!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="tools"><div class="seg" role="group" aria-label="Language / اللغة">
+<button id="l-ar" data-l="ar">العربية فقط</button>
+<button id="l-mix" data-l="mix">عربي + English terms</button>
+<button id="l-en" data-l="en">English only</button>
+</div>
+<button class="ico-btn" id="th-btn" type="button" aria-label="Dark mode"></button><button class="out" id="out-btn" type="button" hidden>خروج</button></div>
+<a class="brand" dir="rtl" href="#home" id="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#e0115f"/><path d="M8 7h10M13 7v7" stroke="#fff" stroke-width="2"/><circle class="dot" cx="13" cy="17" r="3" fill="#fff"/></svg><span id="bt">بنك أسئلة معامل الفيزياء</span></a>
+</div></header>
+<main id="app"></main>
+<footer><div class="wrap"><button id="ans-btn" class="ta" type="button">للمعيد</button></div></footer>
+<dialog id="dlg"><form id="dlg-f" method="dialog"><h2 id="dlg-t">إظهار الإجابات</h2><label for="dlg-in" id="dlg-l">كود المعيد</label><input id="dlg-in" type="password" autocomplete="off"><p class="err" id="dlg-e"></p><div class="row"><button class="btn" id="dlg-ok" type="submit">إظهار</button><button class="btn ghost" id="dlg-x" type="button">إلغاء</button></div></form></dialog>
+<script>
+{
+let EXP=[],BANK=null,BANKERR="",KEY=null,EDIT=null,DRAFT=null,QMSG="",SMSG="",GMSG="",KMSG="";
+const ITER=600000;
+let ANS=null;
+const UI={
+ en:{site:"Physics Labs Question Bank",sub:"Practical lab exam, 14 to 17 December 2026. Five experiments, each with 24 questions worth 45 marks, grouped by category and level.",scale:["Easy = 1 mark","Medium = 2 marks","Hard = 3 marks"],
+  lv:{easy:"Easy",medium:"Medium",hard:"Hard"},mk:m=>m==1?"1 mark":m+" marks",ans:"Answer",guide:"Answer (marking guide)",sum:"Marks summary",cat:"Category",qs:"Questions",marks:"Marks",tot:"Total",
+  count:"24 questions · 45 marks",open:"Open questions",back:"Home",prev:"Previous",next:"Next",foot:"Easy = 1 mark, Medium = 2 marks, Hard = 3 marks.",
+  exam:"Student exam",show:"Show answers",hide:"Hide answers",code:"TA code",showBtn:"Show",cancel:"Cancel",bad:"That code is not right.",nocrypto:"This browser can't unlock the answers. Open the file in Chrome, Edge, Firefox or Safari.",
+  locked:"Answers are hidden. The TA can show them with the Show answers button and the TA code.",
+  xsub:"Each new exam draws random questions with the same total marks, the same easy, medium and hard mix, and the same question categories as every other student's exam. Answers stay hidden until the TA shows them.",
+  scope:"Experiments",all:"All five experiments, mixed",size:"Exam length",sizes:["Short: 5 questions, 10 marks","Standard: 8 questions, 15 marks","Long: 10 questions, 20 marks"],
+  gen:"New exam",load:"Open an exam by its code",loadBtn:"Open",xcode:"Exam code",badcode:"No exam has that code.",nq:n=>n+" questions",nm:n=>n+" marks",
+  xstart:"Start a student exam",xline:"A new random exam for each student, balanced in marks, level and question type.",q:"Q",dark:"Dark mode",light:"Light mode",ta:"For TA",exS:"Show answers",exH:"Hide answers",out:"Exit",ent:"Choose how to enter",asS:"Enter as student",asT:"Enter as TA",sLine:"Questions with their categories, levels and marks, without answers.",tLine:"Needs the TA code. Shows the answers and lets you start a student exam.",taIn:"Enter as TA",rS:"Student",rT:"TA",fOn:"Showing",fAll:"Show all questions",fN:n=>n==1?"1 question":n+" questions",fTip:"Tap any number to show only those questions.",allE:"All experiments",allSub:"The questions of all five experiments, grouped by experiment. Use the filter to pick a category or level across all of them.",allCount:"120 questions · 225 marks",fE:"Experiment",lvT:"Level",fAny:"All",fltT:"Filter questions",fNone:"No questions match this filter.",selE:"Selected experiments",fHint:"Tap a choice to show it alone, then tap more to add or remove them. Tap All to show everything, and tap it again to keep only the first choice.",
+  loading:"Loading the questions…",errFile:"The site can't load its questions when the file is opened straight from your computer. Open it from its GitHub Pages link, or run a small local server in the site folder (see the guide).",errNet:"The questions file could not be loaded. Check your connection and reload the page.",
+  setT:"Set the TA code",setL:"This page shows only once, before the TA code exists. The code is saved to the site on GitHub, and after that this page never shows again on any device.",
+  setC:"New TA code",setC2:"Type the code again",rU:"At least one capital letter (A to Z)",rL:"At least 3 small letters (a to z)",rS:"At least one symbol, such as @ # $ !",rD:"At least 3 digits (0 to 9)",rN:"At least 10 characters, with no spaces",
+  setA:"Answers file",setAH:"Choose the file “Answers For Setup (Keep Private).json” that came with the site. Its answers are locked with your new code before they are saved, so students can't read them.",
+  setGo:"Save the code",setNote:"Only someone with a GitHub access key for this site can save the code, so a student can't set it.",
+  setBadRule:"The code doesn't meet all the rules above.",setBadSame:"The two codes don't match.",setNoFile:"Choose the answers file first.",setBadFile:"That file isn't the answers file for these questions.",
+  ghT:"GitHub settings",kT:"Change the TA code",kL:"The answers are unlocked with the current code and locked again with the new one, then saved to GitHub. After that, only the new code works, on every device.",kOld:"Current TA code",kNew:"New TA code",kNew2:"New TA code again",kGo:"Change the code",kBadOld:"The current TA code is not correct.",kSameOld:"The new code is the same as the current one.",kDone:"The TA code is changed. Use the new code from now on, on every device.",ghL:"The access key is kept only in this browser, never on the site. You need it to save questions from this device.",ghTok:"GitHub access key (fine-grained token)",ghTokH:"Made on GitHub for this one site only, with Contents set to Read and write. The guide shows how.",
+  ghOwn:"GitHub user name",ghRepo:"Site (repository) name",ghBr:"Branch",ghSaveB:"Check and save",ghForget:"Forget the key on this device",ghGone:"The key was removed from this browser.",ghOk:"Connected. Saved in this browser only.",ghNeed:"Add the GitHub access key, user name and site name first, in GitHub settings.",
+  e401:"GitHub didn't accept the access key. It may be mistyped or expired.",e404:"GitHub couldn't find the site or the key has no access to it. Check the user name, site name and the key's permissions.",e409:"The questions changed on GitHub at the same moment. Try saving again.",eNet:"Couldn't reach GitHub. Check your connection and try again.",eKey:"The TA code on the site has changed. Exit and enter again with the current code.",
+  saving:"Saving to GitHub…",qAdd:"Add a question",qAddT:"Add a question",qAddL:"New questions and changes show for students about a minute after you save.",qEdit:"Edit",qDel:"Delete",qEditT:"Edit",
+  qQar:"Question in Arabic",qQen:"Question in English",qAar:"Answer in Arabic",qAen:"Answer in English",qMk:"Marks follow the level so student exams stay balanced.",
+  qHint:"To show an English term in the Arabic + English mode, write it like [[الاستطالة|extension]]. Put formulas between backticks, like `F = kx`.",
+  qNeed:"Write the question and its answer in both Arabic and English, so all three language modes work.",qSave:"Save",qSaved:"Saved.",qSavedE:"Changes saved.",qLive:"Students will see it in about a minute.",qDeleted:"Question deleted.",qDelAsk:"Delete % for everyone?"},
+ ar:{site:"بنك أسئلة معامل الفيزياء",sub:"الامتحان العملي من 14 إلى 17 ديسمبر 2026. خمس تجارب، في كل تجربة 24 سؤالًا مجموعها 45 درجة، مقسمة حسب التصنيف ومستوى الصعوبة.",scale:["سهل = درجة واحدة","متوسط = درجتان","صعب = 3 درجات"],
+  lv:{easy:"سهل",medium:"متوسط",hard:"صعب"},mk:m=>m==1?"درجة واحدة":m==2?"درجتان":m+" درجات",ans:"الإجابة",guide:"الإجابة (دليل التصحيح)",sum:"ملخص الدرجات",cat:"التصنيف",qs:"عدد الأسئلة",marks:"الدرجات",tot:"المجموع",
+  count:"24 سؤالًا · 45 درجة",open:"افتح الأسئلة",back:"الرئيسية",prev:"السابقة",next:"التالية",foot:"سهل = درجة واحدة، متوسط = درجتان، صعب = 3 درجات.",
+  exam:"امتحان الطالب",show:"إظهار الإجابات",hide:"إخفاء الإجابات",code:"كود المعيد",showBtn:"إظهار",cancel:"إلغاء",bad:"الكود غير صحيح.",nocrypto:"هذا المتصفح لا يستطيع فتح الإجابات. افتح الملف على Chrome أو Edge أو Firefox أو Safari.",
+  locked:"الإجابات مخفية. يُظهرها المعيد من زر «إظهار الإجابات» بكود المعيد.",
+  xsub:"كل امتحان جديد يختار أسئلة عشوائية بنفس مجموع الدرجات، ونفس توزيع السهل والمتوسط والصعب، ونفس تصنيفات الأسئلة لكل الطلاب. الإجابات مخفية حتى يُظهرها المعيد.",
+  scope:"التجارب",all:"التجارب الخمس مختلطة",size:"طول الامتحان",sizes:["قصير: 5 أسئلة، 10 درجات","عادي: 8 أسئلة، 15 درجة","طويل: 10 أسئلة، 20 درجة"],
+  gen:"امتحان جديد",load:"افتح امتحانًا بكوده",loadBtn:"افتح",xcode:"كود الامتحان",badcode:"لا يوجد امتحان بهذا الكود.",nq:n=>n==10?"10 أسئلة":n+(n<=10?" أسئلة":" سؤالًا"),nm:n=>n+" درجة",
+  xstart:"ابدأ امتحان طالب",xline:"امتحان عشوائي جديد لكل طالب، متوازن في الدرجات والمستوى ونوع الأسئلة.",q:"س",dark:"الوضع الداكن",light:"الوضع الفاتح",ta:"للمعيد",exS:"إظهار الإجابات",exH:"إخفاء الإجابات",out:"خروج",ent:"اختر طريقة الدخول",asS:"دخول كطالب",asT:"دخول كمعيد",sLine:"الأسئلة بتصنيفاتها ومستوياتها ودرجاتها، من غير إجابات.",tLine:"يحتاج كود المعيد. تظهر الإجابات ويمكنك بدء امتحان لطالب.",taIn:"دخول كمعيد",rS:"طالب",rT:"معيد",fOn:"المعروض",fAll:"عرض كل الأسئلة",fN:n=>n==1?"سؤال واحد":n==2?"سؤالان":n<=10?n+" أسئلة":n+" سؤالًا",fTip:"اضغط على أي رقم لعرض هذه الأسئلة فقط.",allE:"كل التجارب",allSub:"أسئلة التجارب الخمس مجمعة حسب التجربة. استخدم الفلتر لاختيار تصنيف أو مستوى في كل التجارب معًا.",allCount:"120 سؤالًا · 225 درجة",fE:"التجربة",lvT:"المستوى",fAny:"الكل",fltT:"فلترة الأسئلة",fNone:"لا توجد أسئلة بهذا الفلتر.",selE:"التجارب المختارة",fHint:"اضغط على أي اختيار لعرضه وحده، ثم اضغط على غيره لإضافته أو إزالته. اضغط «الكل» لعرض كل شيء، واضغطه مرة أخرى للإبقاء على الاختيار الأول فقط.",
+  loading:"جارٍ تحميل الأسئلة…",errFile:"لا يستطيع الموقع تحميل الأسئلة عند فتح الملف مباشرة من جهازك. افتحه من رابط GitHub Pages، أو شغّل خادمًا محليًا صغيرًا في مجلد الموقع (الطريقة في الدليل).",errNet:"تعذّر تحميل ملف الأسئلة. تأكد من الاتصال وأعد تحميل الصفحة.",
+  setT:"تعيين كود المعيد",setL:"تظهر هذه الصفحة مرة واحدة فقط قبل وجود كود المعيد. يُحفظ الكود في الموقع على GitHub، وبعدها لا تظهر هذه الصفحة مرة أخرى على أي جهاز.",
+  setC:"كود المعيد الجديد",setC2:"اكتب الكود مرة أخرى",rU:"حرف كبير واحد على الأقل (A إلى Z)",rL:"3 حروف صغيرة على الأقل (a إلى z)",rS:"رمز واحد على الأقل، مثل @ # $ !",rD:"3 أرقام على الأقل (0 إلى 9)",rN:"10 خانات على الأقل، بدون مسافات",
+  setA:"ملف الإجابات",setAH:"اختر الملف «Answers For Setup (Keep Private).json» المرفق مع الموقع. تُقفل إجاباته بالكود الجديد قبل حفظها، فلا يستطيع الطلاب قراءتها.",
+  setGo:"احفظ الكود",setNote:"لا يستطيع حفظ الكود إلا من معه مفتاح وصول GitHub لهذا الموقع، فلا يستطيع الطالب تعيينه.",
+  setBadRule:"الكود لا يحقق كل الشروط المذكورة أعلاه.",setBadSame:"الكودان غير متطابقين.",setNoFile:"اختر ملف الإجابات أولًا.",setBadFile:"هذا ليس ملف الإجابات الخاص بهذه الأسئلة.",
+  ghT:"إعدادات GitHub",kT:"تغيير كود المعيد",kL:"تُفتح الإجابات بالكود الحالي وتُقفل بالكود الجديد، ثم تُحفظ على GitHub. بعدها يعمل الكود الجديد فقط، على كل الأجهزة.",kOld:"كود المعيد الحالي",kNew:"كود المعيد الجديد",kNew2:"اكتب الكود الجديد مرة أخرى",kGo:"غيّر الكود",kBadOld:"كود المعيد الحالي غير صحيح.",kSameOld:"الكود الجديد هو نفس الكود الحالي.",kDone:"تم تغيير كود المعيد. استخدم الكود الجديد من الآن على كل الأجهزة.",ghL:"يُحفظ مفتاح الوصول في هذا المتصفح فقط، ولا يُحفظ في الموقع. تحتاجه لحفظ الأسئلة من هذا الجهاز.",ghTok:"مفتاح وصول GitHub (fine-grained token)",ghTokH:"يُنشأ على GitHub لهذا الموقع فقط، مع صلاحية Contents: Read and write. الطريقة في الدليل.",
+  ghOwn:"اسم المستخدم على GitHub",ghRepo:"اسم الموقع (المستودع)",ghBr:"الفرع (Branch)",ghSaveB:"تحقق واحفظ",ghForget:"احذف المفتاح من هذا الجهاز",ghGone:"تم حذف المفتاح من هذا المتصفح.",ghOk:"تم الاتصال. محفوظ في هذا المتصفح فقط.",ghNeed:"أضف مفتاح وصول GitHub واسم المستخدم واسم الموقع أولًا من إعدادات GitHub.",
+  e401:"لم يقبل GitHub مفتاح الوصول. ربما كُتب خطأ أو انتهت صلاحيته.",e404:"لم يجد GitHub الموقع، أو المفتاح ليس له صلاحية عليه. راجع اسم المستخدم واسم الموقع وصلاحيات المفتاح.",e409:"تغيّرت الأسئلة على GitHub في نفس اللحظة. جرّب الحفظ مرة أخرى.",eNet:"تعذّر الوصول إلى GitHub. تأكد من الاتصال وحاول مرة أخرى.",eKey:"تغيّر كود المعيد في الموقع. اخرج وادخل مرة أخرى بالكود الحالي.",
+  saving:"جارٍ الحفظ على GitHub…",qAdd:"إضافة سؤال",qAddT:"إضافة سؤال",qAddL:"الأسئلة الجديدة والتعديلات تظهر للطلاب بعد الحفظ بدقيقة تقريبًا.",qEdit:"تعديل",qDel:"حذف",qEditT:"تعديل",
+  qQar:"السؤال بالعربية",qQen:"السؤال بالإنجليزية",qAar:"الإجابة بالعربية",qAen:"الإجابة بالإنجليزية",qMk:"الدرجة تتبع المستوى حتى تبقى امتحانات الطلاب متوازنة.",
+  qHint:"لإظهار مصطلح إنجليزي في وضع «عربي + English terms» اكتبه هكذا: [[الاستطالة|extension]]. وضع القوانين بين علامتي `، مثل `F = kx`.",
+  qNeed:"اكتب السؤال وإجابته بالعربية والإنجليزية معًا، حتى تعمل أوضاع اللغة الثلاثة.",qSave:"حفظ",qSaved:"تم الحفظ.",qSavedE:"تم حفظ التعديلات.",qLive:"سيظهر للطلاب بعد دقيقة تقريبًا.",qDeleted:"تم حذف السؤال.",qDelAsk:"حذف % عند الجميع؟"}};
+const CAT={recall:["Recall Questions","أسئلة عادية"],units:["Units of Measurement Questions","أسئلة وحدات القياس"],applied:["Applied Questions","أسئلة تطبيقية"],practical:["Practical Hands-On Questions","أسئلة عملية"],creative:["Creative Thinking Questions","أسئلة إبداعية"]};
+const ICON={
+all:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="22" y="10" width="50" height="36" rx="6"/><rect x="88" y="10" width="50" height="36" rx="6"/><rect x="22" y="56" width="50" height="36" rx="6"/><rect x="88" y="56" width="50" height="36" rx="6" fill="#e0115f" fill-opacity=".25" stroke="#e0115f"/></svg>',
+measuring:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="30" width="140" height="16" rx="2"/><path d="M20 46v34l14-12V46M72 22h26v28H72zM78 50v30l12-12V50"/><path d="M40 30v-6M50 30v-4M60 30v-6M110 30v-6M120 30v-4M130 30v-6M140 30v-4" stroke-width="2"/><path d="M75 46v-5M80 46v-4M85 46v-5M90 46v-4M95 46v-5" stroke="#e0115f" stroke-width="2"/></svg>',
+hooke:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M30 94h100M50 94V8h56"/><path d="M90 8v8l-12 5 24 6-24 6 24 6-24 6 24 6-12 5v6" stroke-width="2.5"/><rect x="77" y="62" width="26" height="20" rx="2" fill="#e0115f" stroke="#e0115f"/><path d="M118 20v62M114 30h8M114 42h8M114 54h8M114 66h8M114 78h8" stroke-width="2"/></svg>',
+pendulum:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M40 8h80M80 8l26 62"/><path d="M80 8v66" stroke-dasharray="4 5" stroke-width="2"/><path d="M54 70q26 16 52 0" stroke-dasharray="4 5" stroke-width="2"/><circle cx="106" cy="74" r="10" fill="#e0115f" stroke="#e0115f"/></svg>',
+capacitors:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M60 14v72M100 14v72" stroke-width="5"/><rect x="66" y="22" width="28" height="56" rx="2" fill="#e0115f" fill-opacity=".25" stroke="#e0115f" stroke-width="2"/><path d="M60 50H20M100 50h40"/><path d="M30 40v-8M26 36h8M128 36h8" stroke-width="2"/></svg>',
+viscosity:'<svg viewBox="0 0 160 100" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M60 6v84a6 6 0 0 0 6 6h28a6 6 0 0 0 6-6V6"/><path d="M62 18h36v74H62z" fill="currentColor" fill-opacity=".15" stroke="none"/><path d="M56 34h48M56 78h48" stroke="#e0115f" stroke-width="2"/><circle cx="80" cy="52" r="6" fill="currentColor" stroke="none"/><path d="M80 60v10" stroke-width="2"/><path d="M112 34v44M108 34h8M108 78h8" stroke-width="2"/></svg>'};
+/* exam blueprints: same slots for every student of a given length */
+const BP=[
+ [["recall","easy"],["units","medium"],["applied","hard"],["practical","medium"],["creative","medium"]],
+ [["recall","easy"],["recall","medium"],["units","medium"],["applied","medium"],["applied","hard"],["practical","easy"],["practical","medium"],["creative","medium"]],
+ [["recall","easy"],["recall","medium"],["units","easy"],["units","medium"],["applied","medium"],["applied","medium"],["applied","hard"],["practical","medium"],["practical","hard"],["creative","medium"]]];
+const SC={all:"ALL",measuring:"MI",hooke:"HK",pendulum:"PD",capacitors:"CP",viscosity:"VS"},SZ=["S","M","L"];
+let L="ar",X=null,XE="";
+const root=document.documentElement;
+let TH=null;try{const t=localStorage.getItem("qb-theme");if(t=="light"||t=="dark")TH=t}catch(e){}
+const isDark=()=>TH?TH=="dark":root.dataset.theme?root.dataset.theme=="dark":matchMedia("(prefers-color-scheme: dark)").matches;
+const MOON='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg>';
+const SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>';
+function applyTheme(){const d=isDark();document.body.classList.toggle("dark",d);const b=document.getElementById("th-btn");b.innerHTML=d?SUN:MOON;const u=ui();b.setAttribute("aria-label",d?u.light:u.dark);b.title=d?u.light:u.dark}
+new MutationObserver(()=>{if(!TH)applyTheme()}).observe(root,{attributes:true,attributeFilter:["data-theme"]});
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>{if(!TH)applyTheme()});
+try{const s=localStorage.getItem("qb-lang");if(["ar","en","mix"].includes(s))L=s}catch(e){}
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+const ui=()=>UI[L=="en"?"en":"ar"];
+function fmt(s){
+ const codes=[];const seen=new Set();
+ s=esc(s).replace(/`([^`]+)`/g,(m,c)=>{codes.push(c);return "\u0000"+(codes.length-1)+"\u0000"});
+ s=s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,(m,a,e)=>{if(L!="mix")return a;const k=e.toLowerCase();if(seen.has(k))return a;seen.add(k);return a+' (<bdi class="t" dir="ltr">'+e+'</bdi>)'});
+ s=s.replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>");
+ s=s.replace(/\u0000(\d+)\u0000/g,(m,i)=>'<bdi class="f" dir="ltr">'+codes[i]+"</bdi>");
+ return s.replace(/\n/g,"<br>");
+}
+const tx=o=>o?fmt(L=="en"?o.en:o.ar):"";
+const plain=o=>(L=="en"?o.en:o.ar).replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g,"$1");
+const catName=k=>L=="en"?CAT[k][0]:L=="mix"?CAT[k][1]+' (<bdi class="t" dir="ltr">'+CAT[k][0]+"</bdi>)":CAT[k][1];
+let ROLE=null,EXSHOW=false,FX=[],FC=[],FL=[],KEEP=false;
+const ansHtml=(e,q)=>ANS?`<div class="a"><b class="al">${q.g?ui().guide:ui().ans}</b>${tx(ANS[q.id])}</div>`:"";
+const ansBlock=(e,q)=>ansHtml(e,q);
+const examAns=(e,q)=>EXSHOW?ansHtml(e,q):"";
+const lockNote=()=>"";
+/* seeded random */
+function rng(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(a,r){for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function build(scope,size,seed){
+ const r=rng(seed*7919+size*31+Object.keys(SC).indexOf(scope)),slots=BP[size];
+ let ex;
+ if(scope=="all"){const pool=[];while(pool.length<slots.length)pool.push(...shuffle(EXP.slice(),r));ex=shuffle(pool.slice(0,slots.length),r)}
+ else ex=slots.map(()=>EXP.find(e=>e.id==scope));
+ const used=new Set(),out=[];
+ slots.forEach(([ck,lv],i)=>{
+  const tryE=[ex[i],...(scope=="all"?shuffle(EXP.filter(e=>e!=ex[i]),r):[])];
+  for(const e of tryE){if(!e)continue;const c=e.cats.find(c=>c.key==ck);if(!c)continue;
+   const opts=shuffle(c.qs.filter(q=>q.lv==lv&&!used.has(q.id)),r);
+   if(opts.length){used.add(opts[0].id);out.push({e,ck,q:opts[0]});return}}
+ });
+ return out;
+}
+function newExam(scope,size){const b=new Uint32Array(1);(globalThis.crypto||{getRandomValues:a=>{a[0]=Math.random()*1e9;return a}}).getRandomValues(b);X={scope,size,seed:1000+b[0]%9000};XE=""}
+const xcode=x=>SC[x.scope]+"-"+SZ[x.size]+"-"+x.seed;
+function entry(){
+ const u=ui();document.title=u.site;
+ const ST='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg>';
+ const TA='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.5" fill="currentColor"/></svg>';
+ app.innerHTML=`<div class="entry"><div class="box"><h1>${u.site}</h1><p>${u.ent}</p><div class="who"><button id="go-s" type="button">${ST}<b>${u.asS}</b><span>${u.sLine}</span></button><button id="go-t" type="button">${TA}<b>${u.asT}</b><span>${u.tLine}</span></button></div></div></div>`;
+ document.getElementById("go-s").onclick=()=>{ROLE="student";ANS=null;EXSHOW=false;go("home")};
+ document.getElementById("go-t").onclick=openDlg;
+}
+function go(h){if(location.hash.slice(1)==h)render(false);else location.hash=h}
+function home(){
+ const u=ui();
+ setTimeout(()=>{const b=document.getElementById("h-add");if(b)b.onclick=()=>openForm(null)},0);
+ document.title=u.site;
+ app.innerHTML=`<div class="hero"><div class="wrap"><h1>${u.site}</h1><div class="scale">${u.scale.map(s=>`<span class="pill">${s}</span>`).join("")}</div></div></div>
+ <div class="wrap"><div class="grid">${ROLE=="ta"?`<div class="xb"><div><h2>${u.exam}</h2><p>${u.xline}</p></div><a class="btn" href="#exam">${u.xstart}</a></div><div class="xb"><div><h2>${u.qAddT}</h2><p>${u.qAddL}</p></div><div class="row" style="margin:0"><button class="btn" id="h-add" type="button">${u.qAdd}</button><a class="btn ghost" href="#gh">${u.ghT}</a><a class="btn ghost" href="#code">${u.kT}</a></div></div>`:""}<a class="card" href="#all">${ICON.all}<h2>${u.allE}</h2><small>${cnt(EXP)}</small><span class="go">${u.open}</span></a>${EXP.map(e=>`<a class="card" href="#${e.id}">${ICON[e.id]}<h2>${tx(e.title)}</h2><small>${cnt([e])}</small><span class="go">${u.open}</span></a>`).join("")}</div></div>`;
+}
+function exp(e0){
+ if(e0&&!(FX.length==1&&FX[0]==e0.id))FX=[e0.id];
+ const u=ui(),list=FX.length?EXP.filter(x=>FX.includes(x.id)):EXP,e=list.length==1?list[0]:null;
+ const i=e?EXP.indexOf(e):-1,pv=e&&EXP[i-1],nx=e&&EXP[i+1];
+ const ttl=e?null:FX.length?u.selE:u.allE;
+ document.title=(e?plain(e.title):ttl)+" · "+u.site;
+ const tbl=e&&e.table?`<div class="data"><h3>${tx(e.caption)}</h3><div class="scroll"><table>${(L=="en"?e.table.en:e.table.ar).map((r,ri)=>`<tr>${r.map((c,ci)=>{const t=(ri==0||ci==0)?"th":"td";return `<${t}>${fmt(c)}</${t}>`}).join("")}</tr>`).join("")}</table></div></div>`:"";
+ const lvl=["easy","medium","hard"],keys=Object.keys(CAT);
+ const allQ=list.flatMap(x=>x.cats.flatMap(c=>c.qs.map(q=>({e:x,c:c.key,q}))));
+ const rows=keys.map(k=>{const qs=allQ.filter(x=>x.c==k);return {k,n:lvl.map(l=>qs.filter(x=>x.q.lv==l).length),q:qs.length,m:qs.reduce((s,x)=>s+x.q.m,0)}}).filter(r=>r.q);
+ const T={n:lvl.map((l,j)=>rows.reduce((s,r)=>s+r.n[j],0)),q:rows.reduce((s,r)=>s+r.q,0),m:rows.reduce((s,r)=>s+r.m,0)};
+ const okC=k=>!FC.length||FC.includes(k),okL=l=>!FL.length||FL.includes(l);
+ const fn=allQ.filter(x=>okC(x.c)&&okL(x.q.lv)).length;
+ const same=(a,b)=>a.length==b.length&&a.every(v=>b.includes(v));
+ const on=(c,l)=>(c||l)&&same(FC,c?[c]:[])&&same(FL,l?[l]:[]);
+ const fc=(v,c,l)=>v?`<button class="fc${on(c,l)?" on":""}" data-c="${c||""}" data-l="${l||""}" aria-pressed="${!!on(c,l)}">${v}</button>`:`${v}`;
+ const short=k=>L=="en"?CAT[k][0]:CAT[k][1];
+ const chip=(lab,pr,attr)=>`<button class="chip" ${attr} aria-pressed="${pr}">${lab}</button>`;
+ const pick=(arr,k,U)=>{if(!arr.length)return [k];const cur=arr.includes(k)?arr.filter(v=>v!=k):[...arr,k];return !cur.length||cur.length==U.length?[]:U.filter(v=>cur.includes(v))};
+ const allT=(arr,U)=>arr.length?[]:[U[0]];
+ const ids=EXP.map(x=>x.id);
+ const fparts=[FC.length?FC.map(catName).join(" + "):"",FL.length?FL.map(l=>u.lv[l]).join(" + "):""].filter(Boolean);
+ const bar=`<div class="fl" role="group" aria-label="${u.fltT}">
+  <div class="fr"><span class="frl">${u.fE}</span><div class="frc">${chip(u.fAny,!FX.length,'data-x=""')}${EXP.map(x=>chip(esc(plain(x.title)),FX.includes(x.id),`data-x="${x.id}"`)).join("")}</div></div>
+  <div class="fr"><span class="frl">${u.cat}</span><div class="frc">${chip(u.fAny,!FC.length,'data-k=""')}${keys.map(k=>chip(short(k),FC.includes(k),`data-k="${k}"`)).join("")}<a class="chip sl" href="#c-sum" id="sum-link">${u.sum} ↓</a></div></div>
+  <div class="fr"><span class="frl">${u.lvT}</span><div class="frc">${chip(u.fAny,!FL.length,'data-v=""')}${lvl.map(l=>chip(u.lv[l],FL.includes(l),`data-v="${l}"`)).join("")}</div></div>
+  <p class="fhint">${u.fHint}</p>
+  ${fparts.length?`<div class="fbar" id="fbar" role="status"><span>${u.fOn}: <b>${fparts.join(" · ")}</b> (${u.fN(fn)})</span><button class="btn ghost" id="f-clr">${u.fAll}</button></div>`:""}</div>`;
+ const qcard=(x,q)=>`<article class="q"><div class="qh"><span class="qn">${u.q}${q.n}</span><span class="lv ${q.lv}">${u.lv[q.lv]}</span><span class="mk">${u.mk(q.m)}</span>${ROLE=="ta"?`<span class="qtools"><button class="mini" type="button" data-ed="${q.id}">${u.qEdit}</button><button class="mini" type="button" data-del="${q.id}">${u.qDel}</button></span>`:""}</div><p class="qt">${tx(q.q)}</p>${ansBlock(x,q)}</article>`;
+ const block=x=>{const cs=x.cats.filter(c=>okC(c.key)).map(c=>({c,qs:c.qs.filter(q=>okL(q.lv))})).filter(y=>y.qs.length);if(!cs.length)return "";
+  const inner=cs.map(({c,qs})=>`<section class="cat" id="c-${x.id}-${c.key}">${e?`<h2>${catName(c.key)}</h2>`:`<h3 class="ch">${catName(c.key)}</h3>`}${c.note?`<p class="note">${tx(c.note)}</p>`:""}${qs.map(q=>qcard(x,q)).join("")}</section>`).join("");
+  return e?inner:`<section class="eb" id="e-${x.id}"><h2 class="eh">${ICON[x.id]}<a href="#${x.id}">${tx(x.title)}</a></h2>${inner}</section>`};
+ const body=list.map(block).join("")||`<p class="note">${u.fNone}</p>`;
+ app.innerHTML=`<div class="ph"><div class="wrap"><a class="back" href="#home">${L=="en"?"←":"→"} ${u.back}</a><h1>${e?ICON[e.id]:ICON.all}<span>${e?tx(e.title):ttl}</span></h1>${e?"":`<p class="psub">${u.allSub}</p>`}${tbl}</div></div>
+ <div class="wrap">${lockNote()}${bar}
+ ${body}
+ <section class="sum" id="c-sum"><h2>${u.sum}${e?"":" · "+ttl}</h2><div class="scroll"><table><thead><tr><th>${u.cat}</th><th>${u.qs}</th>${lvl.map(l=>`<th>${u.lv[l]}</th>`).join("")}<th>${u.marks}</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${catName(r.k)}</td><td>${fc(r.q,r.k,null)}</td>${r.n.map((x,j)=>`<td>${fc(x,r.k,lvl[j])}</td>`).join("")}<td>${r.m}</td></tr>`).join("")}</tbody><tfoot><tr><td>${u.tot}</td><td>${fc(T.q,null,null)}</td>${T.n.map((x,j)=>`<td>${fc(x,null,lvl[j])}</td>`).join("")}<td>${T.m}</td></tr></tfoot></table></div><p class="note">${u.fTip} ${u.foot}</p></section>
+ <div class="pn"><span>${pv?`<a href="#${pv.id}">${u.prev}: ${tx(pv.title)}</a>`:""}</span><span>${nx?`<a href="#${nx.id}">${u.next}: ${tx(nx.title)}</a>`:""}</span></div></div>`;
+ const beh=()=>matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth";
+ const top=()=>{const t=document.getElementById("fbar")||app.querySelector(".fl");t&&t.scrollIntoView({behavior:beh(),block:"start"})};
+ app.querySelectorAll("button.fc").forEach(b=>b.onclick=()=>{const c=b.dataset.c||null,l=b.dataset.l||null;if((!c&&!l)||on(c,l)){FC=[];FL=[]}else{FC=c?[c]:[];FL=l?[l]:[]}render(true);top()});
+ app.querySelectorAll(".fl [data-x]").forEach(b=>b.onclick=()=>{const k=b.dataset.x;FX=k?pick(FX,k,ids):allT(FX,ids);const h=FX.length==1?FX[0]:"all";if(location.hash.slice(1)==h)render(true);else{KEEP=true;location.hash=h}});
+ app.querySelectorAll(".fl [data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;FC=k?pick(FC,k,keys):allT(FC,keys);render(true)});
+ app.querySelectorAll(".fl [data-v]").forEach(b=>b.onclick=()=>{const k=b.dataset.v;FL=k?pick(FL,k,lvl):allT(FL,lvl);render(true)});
+ const sl=document.getElementById("sum-link");if(sl)sl.onclick=ev=>{ev.preventDefault();document.getElementById("c-sum").scrollIntoView({behavior:beh()})};
+ const cl=document.getElementById("f-clr");if(cl)cl.onclick=()=>{FC=[];FL=[];render(true)};
+ app.querySelectorAll("[data-ed]").forEach(b=>b.onclick=()=>openForm(b.dataset.ed));
+ app.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>delQ(b.dataset.del));
+}
+function exam(){
+ const u=ui();
+ if(!X)newExam("all",1);
+ document.title=u.exam+" · "+u.site;
+ const list=build(X.scope,X.size,X.seed);
+ const tot=list.reduce((s,x)=>s+x.q.m,0),lc={easy:0,medium:0,hard:0},cc={};
+ list.forEach(x=>{lc[x.q.lv]++;cc[x.ck]=(cc[x.ck]||0)+1});
+ const nm=n=>L=="en"?u.nm(n):(n==1?"درجة واحدة":n==2?"درجتان":n<=10?n+" درجات":n+" درجة");
+ app.innerHTML=`<div class="ph"><div class="wrap"><a class="back" href="#home">${L=="en"?"←":"→"} ${u.back}</a><h1><span>${u.exam}</span></h1><div class="intro"><p>${u.xsub}</p></div>
+ <div class="setup"><label for="ex-scope">${u.scope}<select id="ex-scope"><option value="all">${u.all}</option>${EXP.map(e=>`<option value="${e.id}">${esc(plain(e.title))}</option>`).join("")}</select></label>
+ <label for="ex-size">${u.size}<select id="ex-size">${u.sizes.map((s,i)=>`<option value="${i}">${s}</option>`).join("")}</select></label>
+ <div><button class="btn" id="ex-new" type="button">${u.gen}</button></div></div>
+ <div class="setup"><label for="ex-code">${u.load}<input id="ex-code" dir="ltr" placeholder="PD-M-4821" autocomplete="off"></label><div><button class="btn ghost" id="ex-open" type="button">${u.loadBtn}</button></div></div>
+ <p class="err" id="ex-err">${XE}</p></div></div>
+ <div class="wrap"><div class="paper"><div class="ph2"><h2>${u.xcode}: <span class="code">${xcode(X)}</span></h2><strong>${u.nq(list.length)} · ${nm(tot)}</strong></div>
+ <div class="bal">${["easy","medium","hard"].map(l=>`<span>${u.lv[l]}: ${lc[l]}</span>`).join("")}${Object.keys(CAT).map(k=>`<span>${L=="en"?CAT[k][0]:CAT[k][1]}: ${cc[k]||0}</span>`).join("")}</div>
+ ${lockNote()}
+ ${[...new Set(list.map(x=>x.e))].filter(e=>e.table).map(e=>`<div class="xd"><h3>${X.scope=="all"?esc(plain(e.title))+": ":""}${tx(e.caption)}</h3><div class="scroll"><table>${(L=="en"?e.table.en:e.table.ar).map((r,ri)=>`<tr>${r.map((c,ci)=>{const t=(ri==0||ci==0)?"th":"td";return `<${t}>${fmt(c)}</${t}>`}).join("")}</tr>`).join("")}</table></div></div>`).join("")}
+ ${list.map((x,i)=>`<article class="q"><div class="qh"><span class="qn">${u.q}${i+1}</span>${X.scope=="all"?`<span class="tag">${esc(plain(x.e.title))}</span>`:""}<span class="tag">${L=="en"?CAT[x.ck][0]:CAT[x.ck][1]}</span><span class="lv ${x.q.lv}">${u.lv[x.q.lv]}</span><span class="mk">${u.mk(x.q.m)}</span></div><p class="qt">${tx(x.q.q)}</p>${examAns(x.e,x.q)}</article>`).join("")}
+ </div></div>`;
+ const sc=document.getElementById("ex-scope"),sz=document.getElementById("ex-size");sc.value=X.scope;sz.value=X.size;
+ document.getElementById("ex-new").onclick=()=>{newExam(sc.value,+sz.value);EXSHOW=false;render(false)};
+ const open=()=>{const v=document.getElementById("ex-code").value.trim().toUpperCase(),m=v.match(/^([A-Z]{2,3})-([SML])-(\d{4})$/),k=m&&Object.keys(SC).find(k=>SC[k]==m[1]);
+  if(!k){XE=u.badcode;render(true);return}X={scope:k,size:SZ.indexOf(m[2]),seed:+m[3]};XE="";render(false)};
+ document.getElementById("ex-open").onclick=open;
+ document.getElementById("ex-code").onkeydown=ev=>{if(ev.key=="Enter")open()};
+}
+function render(keep){
+ const r=root;r.lang=L=="en"?"en":"ar";r.dir=L=="en"?"ltr":"rtl";
+ const u=ui();
+ document.getElementById("bt").textContent=u.site;
+ applyTheme();document.getElementById("brand").dir=L=="en"?"ltr":"rtl";
+ const ab=document.getElementById("ans-btn");ab.hidden=!(ROLE=="ta"&&location.hash.slice(1)=="exam");ab.textContent=EXSHOW?u.exH:u.exS;ab.classList.toggle("on",EXSHOW);
+ const ob=document.getElementById("out-btn");ob.hidden=!ROLE;ob.textContent=u.out+(ROLE?" ("+(ROLE=="ta"?u.rT:u.rS)+")":"");
+ document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==L));
+ const id=location.hash.slice(1),e=EXP.find(x=>x.id==id);
+ const y=window.scrollY;
+ !BANK?boot():!BANK.key&&ROLE!="student"?setup():!ROLE?entry():e?exp(e):id=="all"?exp(null):ROLE=="ta"&&id=="exam"?exam():ROLE=="ta"&&id=="q"?qform():ROLE=="ta"&&id=="gh"?ghview():ROLE=="ta"&&id=="code"?codeview():home();
+ window.scrollTo(0,keep?y:0);
+}
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const u8b64=u=>{let s="";for(let i=0;i<u.length;i+=0x8000)s+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(s)};
+const TE=new TextEncoder(),TD=new TextDecoder();
+const rnd=n=>crypto.getRandomValues(new Uint8Array(n));
+async function deriveKey(code,salt,iter){
+ const km=await crypto.subtle.importKey("raw",TE.encode(code),"PBKDF2",false,["deriveKey"]);
+ return crypto.subtle.deriveKey({name:"PBKDF2",salt:b64(salt),iterations:iter,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+}
+async function encJ(key,obj){const iv=rnd(12);const c=await crypto.subtle.encrypt({name:"AES-GCM",iv},key,TE.encode(JSON.stringify(obj)));return {v:u8b64(iv),c:u8b64(new Uint8Array(c))}}
+async function decJ(key,o){return JSON.parse(TD.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:b64(o.v)},key,b64(o.c))))}
+async function unlock(code){
+ const k=BANK.key,key=await deriveKey(code,k.s,k.i);
+ if(await decJ(key,k.check)!=="qb-ok")throw Error("bad");
+ return {key,ans:BANK.answers?await decJ(key,BANK.answers):{}};
+}
+/* ---------- data ---------- */
+const sumM=qs=>qs.reduce((s,q)=>s+q.m,0);
+const cnt=list=>{const qs=list.flatMap(e=>e.cats.flatMap(c=>c.qs)),u=ui();return u.nq(qs.length)+" · "+(L=="en"?u.nm(sumM(qs)):sumM(qs)+" درجة")};
+const MK={easy:1,medium:2,hard:3};
+function prep(b){
+ BANK=b;EXP=b.exps;
+ EXP.forEach(e=>{Object.keys(CAT).forEach(k=>{if(!e.cats.find(c=>c.key==k))e.cats.push({key:k,note:null,qs:[]})});
+  e.cats.sort((a,c)=>Object.keys(CAT).indexOf(a.key)-Object.keys(CAT).indexOf(c.key));
+  let n=0;e.cats.forEach(c=>c.qs.forEach(q=>{q.n=++n;q.m=MK[q.lv]||q.m;q.g=c.key=="practical"}))});
+}
+async function load(){
+ try{const r=await fetch("data/bank.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(r.status);prep(await r.json());BANKERR=""}
+ catch(e){BANKERR=location.protocol=="file:"?"file":"net"}
+ render(false);
+}
+function boot(){
+ const u=ui();document.title=u.site;
+ app.innerHTML=`<div class="entry"><div class="box wide"><h1>${u.site}</h1>${BANKERR?`<p class="msg bad" role="alert">${BANKERR=="file"?u.errFile:u.errNet}</p>`:`<p>${u.loading}</p>`}</div></div>`;
+}
+/* ---------- code rules ---------- */
+const RULES=[["rU",c=>/[A-Z]/.test(c)],["rL",c=>(c.match(/[a-z]/g)||[]).length>=3],["rS",c=>/[^A-Za-z0-9\s]/.test(c)],["rD",c=>(c.match(/[0-9]/g)||[]).length>=3],["rN",c=>c.length>=10&&!/\s/.test(c)]];
+const ruleOk=c=>RULES.every(([,f])=>f(c));
+const rulesHtml=c=>{const u=ui();return `<ul class="rules" id="rules">${RULES.map(([k,f])=>`<li class="${f(c)?"ok":"no"}">${f(c)?"✓":"○"} ${u[k]}</li>`).join("")}</ul>`};
+/* ---------- GitHub ---------- */
+function ghDef(){
+ const h=location.hostname||"",seg=(location.pathname||"/").split("/").filter(Boolean)[0]||"";
+ return h.endsWith(".github.io")?{owner:h.split(".")[0],repo:seg||h}:{owner:"",repo:""};
+}
+function ghCfg(){let c={};try{c=JSON.parse(localStorage.getItem("qb-gh")||"{}")||{}}catch(e){}const d=ghDef();return {token:c.token||"",owner:c.owner||d.owner,repo:c.repo||d.repo,branch:c.branch||""}}
+function ghSave(c){try{localStorage.setItem("qb-gh",JSON.stringify(c))}catch(e){}}
+const GHP="data/bank.json";
+async function gh(c,path,opt={}){
+ const r=await fetch("https://api.github.com/repos/"+encodeURIComponent(c.owner)+"/"+encodeURIComponent(c.repo)+path,{...opt,headers:{"Accept":"application/vnd.github+json","Authorization":"Bearer "+c.token,"X-GitHub-Api-Version":"2022-11-28",...(opt.body?{"Content-Type":"application/json"}:{})}});
+ if(!r.ok){const e=Error("gh "+r.status);e.status=r.status;throw e}
+ return r.json();
+}
+async function ghRead(c){
+ if(!c.branch){const info=await gh(c,"");c.branch=info.default_branch||"main";ghSave(c)}
+ const f=await gh(c,"/contents/"+GHP+"?ref="+encodeURIComponent(c.branch));
+ let b64s=f.content;
+ if(!b64s||f.encoding!="base64"){const bl=await gh(c,"/git/blobs/"+f.sha);b64s=bl.content}
+ return {sha:f.sha,obj:JSON.parse(TD.decode(b64(b64s.replace(/\s/g,""))))};
+}
+async function ghWrite(c,obj,sha,msg){
+ const body=JSON.stringify(obj,null,1);
+ return gh(c,"/contents/"+GHP,{method:"PUT",body:JSON.stringify({message:msg,content:u8b64(TE.encode(body)),sha,branch:c.branch})});
+}
+const ghErr=e=>{const u=ui(),s=e&&e.status;return s==401?u.e401:s==403||s==404?u.e404:s==409||s==422?u.e409:u.eNet};
+async function mutate(fn,msg){
+ const c=ghCfg();if(!c.token||!c.owner||!c.repo)throw Object.assign(Error("cfg"),{cfg:1});
+ const {sha,obj}=await ghRead(c);
+ if(!obj.key||obj.key.s!==BANK.key.s)throw Object.assign(Error("key"),{key:1});
+ const ans=obj.answers?await decJ(KEY,obj.answers):{};
+ fn(obj,ans);
+ obj.answers=await encJ(KEY,ans);
+ await ghWrite(c,obj,sha,msg);
+ prep(obj);ANS=ans;
+}
+/* ---------- one-time setup ---------- */
+function setup(){
+ const u=ui(),c=ghCfg();document.title=u.setT+" · "+u.site;
+ app.innerHTML=`<div class="ph"><div class="wrap"><h1><span>${u.setT}</span></h1><p class="psub">${u.setL}</p></div></div>
+ <div class="wrap"><form class="form" id="set-f" autocomplete="off">
+ <label for="set-c">${u.setC}<input id="set-c" type="password" dir="ltr" autocomplete="new-password"></label>
+ ${rulesHtml("")}
+ <label for="set-c2">${u.setC2}<input id="set-c2" type="password" dir="ltr" autocomplete="new-password"></label>
+ <label for="set-a">${u.setA}<input id="set-a" type="file" accept=".json,application/json"><span class="hint">${u.setAH}</span></label>
+ <label for="set-t">${u.ghTok}<input id="set-t" type="password" dir="ltr" value="${esc(c.token)}"><span class="hint">${u.ghTokH}</span></label>
+ <div class="two"><label for="set-o">${u.ghOwn}<input id="set-o" dir="ltr" value="${esc(c.owner)}"></label><label for="set-r">${u.ghRepo}<input id="set-r" dir="ltr" value="${esc(c.repo)}"></label></div>
+ ${SMSG?`<p class="msg ${SMSG.ok?"ok":"bad"}" role="status">${SMSG.t}</p>`:""}
+ <div class="row"><button class="btn" id="set-go" type="submit">${u.setGo}</button><button class="btn ghost" id="set-s" type="button">${u.asS}</button></div>
+ <p class="hint">${u.setNote}</p></form></div>`;
+ const ci=document.getElementById("set-c");
+ ci.oninput=()=>{document.getElementById("rules").outerHTML=rulesHtml(ci.value)};
+ document.getElementById("set-s").onclick=()=>{SMSG="";ROLE="student";ANS=null;go("home")};
+ document.getElementById("set-f").onsubmit=async ev=>{
+  ev.preventDefault();const code=ci.value,code2=document.getElementById("set-c2").value;
+  const say=(t,ok)=>{SMSG={t,ok};render(true)};
+  if(!ruleOk(code))return say(u.setBadRule);
+  if(code!==code2)return say(u.setBadSame);
+  const f=document.getElementById("set-a").files&&document.getElementById("set-a").files[0];
+  if(!f)return say(u.setNoFile);
+  let ans;try{ans=JSON.parse(await f.text());if(!ans||typeof ans!="object"||Array.isArray(ans))throw 0}catch(e){return say(u.setBadFile)}
+  const g={token:document.getElementById("set-t").value.trim(),owner:document.getElementById("set-o").value.trim(),repo:document.getElementById("set-r").value.trim(),branch:""};
+  if(!g.token||!g.owner||!g.repo)return say(u.ghNeed);
+  if(!(globalThis.crypto&&crypto.subtle))return say(u.nocrypto);
+  SMSG={t:u.saving,ok:1};render(true);
+  try{
+   const {sha,obj}=await ghRead(g);ghSave(g);
+   if(obj.key){prep(obj);SMSG="";return render(false)}
+   const ids=new Set(obj.exps.flatMap(e=>e.cats.flatMap(c=>c.qs.map(q=>q.id))));
+   const keep={};Object.keys(ans).forEach(k=>{if(ids.has(k))keep[k]=ans[k]});
+   if(!Object.keys(keep).length)return say(u.setBadFile);
+   const salt=u8b64(rnd(16)),key=await deriveKey(code,salt,ITER);
+   obj.key={s:salt,i:ITER,check:await encJ(key,"qb-ok")};
+   obj.answers=await encJ(key,keep);
+   await ghWrite(g,obj,sha,"Set the TA code");
+   prep(obj);KEY=key;ANS=keep;ROLE="ta";SMSG="";go("home");
+  }catch(e){say(ghErr(e))}
+ };
+}
+/* ---------- add / edit / delete ---------- */
+function findQ(id){for(const e of EXP)for(const c of e.cats){const q=c.qs.find(q=>q.id==id);if(q)return {e,c,q}}return null}
+function openForm(id){
+ EDIT=id;QMSG="";const f=id&&findQ(id),a=(id&&ANS&&ANS[id])||{};
+ DRAFT=f?{x:f.e.id,k:f.c.key,l:f.q.lv,qen:f.q.q.en,qar:f.q.q.ar,aen:a.en||"",aar:a.ar||""}:{x:(FX.length==1?FX[0]:EXP[0].id),k:FC.length==1?FC[0]:"recall",l:FL.length==1?FL[0]:"easy",qen:"",qar:"",aen:"",aar:""};
+ go("q");
+}
+function qform(){
+ const u=ui(),d=DRAFT||(openForm(null),DRAFT),ed=EDIT&&findQ(EDIT);
+ document.title=(ed?u.qEditT:u.qAddT)+" · "+u.site;
+ const sel=(id,opts,v)=>`<select id="${id}">${opts.map(([k,t])=>`<option value="${k}"${k==v?" selected":""}>${t}</option>`).join("")}</select>`;
+ const ta=(id,lab,v,dir)=>`<label for="${id}">${lab}<textarea id="${id}" dir="${dir}">${esc(v)}</textarea></label>`;
+ app.innerHTML=`<div class="ph"><div class="wrap"><a class="back" href="#home">${L=="en"?"←":"→"} ${u.back}</a><h1><span>${ed?u.qEditT+" "+u.q+ed.q.n:u.qAddT}</span></h1></div></div>
+ <div class="wrap"><form class="form" id="q-f">
+ <div class="two"><label for="q-x">${u.fE}${sel("q-x",EXP.map(e=>[e.id,esc(plain(e.title))]),d.x)}</label>
+ <label for="q-k">${u.cat}${sel("q-k",Object.keys(CAT).map(k=>[k,L=="en"?CAT[k][0]:CAT[k][1]]),d.k)}</label>
+ <label for="q-l">${u.lvT}${sel("q-l",["easy","medium","hard"].map(l=>[l,u.lv[l]+" · "+u.mk(MK[l])]),d.l)}<span class="hint">${u.qMk}</span></label></div>
+ <div class="two">${ta("q-qar",u.qQar,d.qar,"rtl")}${ta("q-qen",u.qQen,d.qen,"ltr")}</div>
+ <div class="two">${ta("q-aar",u.qAar,d.aar,"rtl")}${ta("q-aen",u.qAen,d.aen,"ltr")}</div>
+ <p class="hint">${u.qHint}</p>
+ ${QMSG?`<p class="msg ${QMSG.ok?"ok":"bad"}" role="status">${QMSG.t}</p>`:""}
+ <div class="row"><button class="btn" id="q-go" type="submit">${u.qSave}</button><a class="btn ghost" href="#home">${u.cancel}</a>${ed?`<button class="btn ghost" id="q-del" type="button">${u.qDel}</button>`:""}</div>
+ </form></div>`;
+ const F={x:"q-x",k:"q-k",l:"q-l",qen:"q-qen",qar:"q-qar",aen:"q-aen",aar:"q-aar"};
+ Object.entries(F).forEach(([k,id])=>{const el=document.getElementById(id);el.oninput=el.onchange=()=>{DRAFT[k]=el.value}});
+ const dl=document.getElementById("q-del");if(dl)dl.onclick=()=>delQ(EDIT);
+ document.getElementById("q-f").onsubmit=async ev=>{
+  ev.preventDefault();Object.entries(F).forEach(([k,id])=>{DRAFT[k]=document.getElementById(id).value});
+  const D={...DRAFT};["qen","qar","aen","aar"].forEach(k=>D[k]=D[k].trim());
+  if(!D.qen||!D.qar||!D.aen||!D.aar){QMSG={t:u.qNeed};return render(true)}
+  QMSG={t:u.saving,ok:1};render(true);
+  try{
+   let nid=EDIT;
+   await mutate((obj,ans)=>{
+    const e=obj.exps.find(e=>e.id==D.x);let c=e.cats.find(c=>c.key==D.k);if(!c){c={key:D.k,note:null,qs:[]};e.cats.push(c)}
+    let q=null;
+    if(EDIT){for(const e2 of obj.exps)for(const c2 of e2.cats){const i=c2.qs.findIndex(q=>q.id==EDIT);if(i>=0){q=c2.qs.splice(i,1)[0]}}
+     if(q&&!EDIT.startsWith(D.x+"-")){delete ans[q.id];q=null}}
+    if(!q){const max=Math.max(0,...e.cats.flatMap(c=>c.qs.map(q=>+String(q.id).split("-").pop()||0)));q={id:D.x+"-"+(max+1)};nid=q.id}
+    Object.assign(q,{lv:D.l,m:MK[D.l],g:D.k=="practical",q:{en:D.qen,ar:D.qar}});delete q.n;
+    c.qs.push(q);ans[q.id]={en:D.aen,ar:D.aar};
+   },(EDIT?"Edit question ":"Add question ")+(nid||D.x));
+   const was=EDIT;EDIT=nid;QMSG={t:(was?u.qSavedE:u.qSaved)+" "+u.qLive,ok:1};
+   if(!was){DRAFT={...DRAFT,qen:"",qar:"",aen:"",aar:""};EDIT=null}
+   render(true);
+  }catch(e){QMSG={t:e.cfg?u.ghNeed:e.key?u.eKey:ghErr(e)};render(true)}
+ };
+}
+async function delQ(id){
+ const u=ui(),f=findQ(id);if(!f)return;
+ if(!(globalThis.confirm?confirm(u.qDelAsk.replace("%",u.q+f.q.n+" · "+plain(f.e.title))):true))return;
+ try{
+  await mutate((obj,ans)=>{for(const e of obj.exps)for(const c of e.cats){const i=c.qs.findIndex(q=>q.id==id);if(i>=0)c.qs.splice(i,1)}delete ans[id]},"Delete question "+id);
+  if(EDIT==id){EDIT=null;DRAFT=null}if(location.hash.slice(1)=="q"){openForm(null);QMSG={t:u.qDeleted+" "+u.qLive,ok:1};render(true)}else{GMSG="";render(true);if(globalThis.alert)alert(u.qDeleted+" "+u.qLive)}
+ }catch(e){const t=e.cfg?u.ghNeed:e.key?u.eKey:ghErr(e);if(location.hash.slice(1)=="q"){QMSG={t};render(true)}else if(globalThis.alert)alert(t)}
+}
+/* ---------- change the TA code ---------- */
+function codeview(){
+ const u=ui();document.title=u.kT+" · "+u.site;
+ app.innerHTML=`<div class="ph"><div class="wrap"><a class="back" href="#home">${L=="en"?"←":"→"} ${u.back}</a><h1><span>${u.kT}</span></h1><p class="psub">${u.kL}</p></div></div>
+ <div class="wrap"><form class="form" id="k-f" autocomplete="off">
+ <label for="k-o">${u.kOld}<input id="k-o" type="password" dir="ltr" autocomplete="current-password"></label>
+ <label for="k-n">${u.kNew}<input id="k-n" type="password" dir="ltr" autocomplete="new-password"></label>
+ ${rulesHtml("")}
+ <label for="k-n2">${u.kNew2}<input id="k-n2" type="password" dir="ltr" autocomplete="new-password"></label>
+ ${KMSG?`<p class="msg ${KMSG.ok?"ok":"bad"}" role="status">${KMSG.t}</p>`:""}
+ <div class="row"><button class="btn" id="k-go" type="submit">${u.kGo}</button><a class="btn ghost" href="#gh">${u.ghT}</a></div></form></div>`;
+ const ni=document.getElementById("k-n");
+ ni.oninput=()=>{document.getElementById("rules").outerHTML=rulesHtml(ni.value)};
+ document.getElementById("k-f").onsubmit=async ev=>{
+  ev.preventDefault();const old=document.getElementById("k-o").value,code=ni.value,code2=document.getElementById("k-n2").value;
+  const say=(t,ok)=>{KMSG={t,ok};render(true)};
+  if(!ruleOk(code))return say(u.setBadRule);
+  if(code!==code2)return say(u.setBadSame);
+  if(code===old)return say(u.kSameOld);
+  if(!(globalThis.crypto&&crypto.subtle))return say(u.nocrypto);
+  const c=ghCfg();if(!c.token||!c.owner||!c.repo)return say(u.ghNeed);
+  KMSG={t:u.saving,ok:1};render(true);
+  try{
+   const {sha,obj}=await ghRead(c);
+   if(!obj.key)return say(u.eKey);
+   let okey,ans;
+   try{okey=await deriveKey(old,obj.key.s,obj.key.i);if(await decJ(okey,obj.key.check)!=="qb-ok")throw 0;ans=obj.answers?await decJ(okey,obj.answers):{}}catch(e){return say(u.kBadOld)}
+   const salt=u8b64(rnd(16)),key=await deriveKey(code,salt,ITER);
+   obj.key={s:salt,i:ITER,check:await encJ(key,"qb-ok")};
+   obj.answers=await encJ(key,ans);
+   await ghWrite(c,obj,sha,"Change the TA code");
+   prep(obj);KEY=key;ANS=ans;say(u.kDone,1);
+  }catch(e){say(ghErr(e))}
+ };
+}
+/* ---------- GitHub settings ---------- */
+function ghview(){
+ const u=ui(),c=ghCfg();document.title=u.ghT+" · "+u.site;
+ app.innerHTML=`<div class="ph"><div class="wrap"><a class="back" href="#home">${L=="en"?"←":"→"} ${u.back}</a><h1><span>${u.ghT}</span></h1><p class="psub">${u.ghL}</p></div></div>
+ <div class="wrap"><form class="form" id="g-f" autocomplete="off">
+ <label for="g-t">${u.ghTok}<input id="g-t" type="password" dir="ltr" value="${esc(c.token)}"><span class="hint">${u.ghTokH}</span></label>
+ <div class="two"><label for="g-o">${u.ghOwn}<input id="g-o" dir="ltr" value="${esc(c.owner)}"></label><label for="g-r">${u.ghRepo}<input id="g-r" dir="ltr" value="${esc(c.repo)}"></label><label for="g-b">${u.ghBr}<input id="g-b" dir="ltr" value="${esc(c.branch)}" placeholder="main"></label></div>
+ ${GMSG?`<p class="msg ${GMSG.ok?"ok":"bad"}" role="status">${GMSG.t}</p>`:""}
+ <div class="row"><button class="btn" id="g-go" type="submit">${u.ghSaveB}</button><button class="btn ghost" id="g-x" type="button">${u.ghForget}</button></div></form></div>`;
+ document.getElementById("g-x").onclick=()=>{try{localStorage.removeItem("qb-gh")}catch(e){}GMSG={t:u.ghGone,ok:1};render(true)};
+ document.getElementById("g-f").onsubmit=async ev=>{
+  ev.preventDefault();const g={token:document.getElementById("g-t").value.trim(),owner:document.getElementById("g-o").value.trim(),repo:document.getElementById("g-r").value.trim(),branch:document.getElementById("g-b").value.trim()};
+  if(!g.token||!g.owner||!g.repo){GMSG={t:u.ghNeed};return render(true)}
+  GMSG={t:u.saving,ok:1};render(true);
+  try{await ghRead(g);ghSave(g);GMSG={t:u.ghOk,ok:1}}catch(e){GMSG={t:ghErr(e)}}
+  render(true);
+ };
+}
+
+const dlg=document.getElementById("dlg"),din=document.getElementById("dlg-in"),derr=document.getElementById("dlg-e");
+document.getElementById("ans-btn").onclick=()=>{EXSHOW=!EXSHOW;render(true)};
+document.getElementById("out-btn").onclick=()=>{ROLE=null;KEY=null;EDIT=null;DRAFT=null;FX=[];FC=[];FL=[];ANS=null;EXSHOW=false;X=null;go("home")};
+function openDlg(){
+ const u=ui();document.getElementById("dlg-t").textContent=u.taIn;document.getElementById("dlg-l").textContent=u.code;
+ document.getElementById("dlg-ok").textContent=u.showBtn;document.getElementById("dlg-x").textContent=u.cancel;
+ dlg.dir=L=="en"?"ltr":"rtl";din.value="";derr.textContent="";
+ if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");din.focus();
+}
+document.getElementById("dlg-x").onclick=()=>dlg.close();
+document.getElementById("dlg-f").onsubmit=async ev=>{
+ ev.preventDefault();const u=ui();
+ if(!(globalThis.crypto&&crypto.subtle)){derr.textContent=u.nocrypto;return}
+ try{const r=await unlock(din.value.trim());KEY=r.key;ANS=r.ans;ROLE="ta";EXSHOW=false;dlg.close();go("home")}catch(e){derr.textContent=u.bad}
+};
+document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("qb-lang",L)}catch(e){}render(true)});
+document.getElementById("th-btn").onclick=()=>{TH=isDark()?"light":"dark";try{localStorage.setItem("qb-theme",TH)}catch(e){}applyTheme()};
+window.addEventListener("hashchange",()=>{const h=location.hash.slice(1);KMSG="";if(!KEEP){if(h=="all")FX=[];else if(EXP.some(x=>x.id==h))FX=[h];else{FX=[];FC=[];FL=[]}}KEEP=false;render(false)});
+render(false);
+load();
+}
+</script>
+</body>
+</html>

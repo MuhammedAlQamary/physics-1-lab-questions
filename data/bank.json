@@ -1,0 +1,1627 @@
+{
+ "version": 1,
+ "key": null,
+ "answers": null,
+ "exps": [
+  {
+   "id": "measuring",
+   "title": {
+    "en": "Measuring Instruments",
+    "ar": "أجهزة القياس"
+   },
+   "caption": null,
+   "table": null,
+   "cats": [
+    {
+     "key": "recall",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the least count of a vernier caliper whose 10 vernier divisions cover 9 mm of the main scale?",
+        "ar": "ما [[أقل قراءة|least count]] لـ[[القدمة ذات الورنية|vernier caliper]] التي تغطي فيها 10 أقسام من [[الورنية|vernier scale]] مسافة `9 mm` من [[المسطرة الرئيسية|main scale]]؟"
+       },
+       "id": "measuring-1"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A micrometer has a pitch of 0.5 mm and 50 divisions on its thimble. What is its least count?",
+        "ar": "[[ميكرومتر|micrometer]] [[خطوة اللولب|pitch]] له `0.5 mm`، وعدد أقسام [[الأسطوانة الدوارة|thimble]] فيه 50 قسمًا. ما [[أقل قراءة|least count]] له؟"
+       },
+       "id": "measuring-2"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What is zero error, and how do you correct a reading for it?",
+        "ar": "ما [[الخطأ الصفري|zero error]]؟ وكيف تصحح القراءة منه؟"
+       },
+       "id": "measuring-3"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Which instrument would you use for each of these, and which part of it? (a) the length of a lab bench, (b) the diameter of a thin wire, (c) the inside diameter of a beaker, (d) the depth of a test tube.",
+        "ar": "أي جهاز تستخدم لقياس كلٍّ مما يأتي، وأي جزء منه؟ (أ) طول منضدة المعمل، (ب) [[قطر|diameter]] سلك رفيع، (ج) [[القطر الداخلي|inside diameter]] لكأس زجاجية، (د) [[عمق|depth]] أنبوبة اختبار."
+       },
+       "id": "measuring-4"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "What does the ratchet on a micrometer do, and why must you always turn the micrometer by the ratchet?",
+        "ar": "ما وظيفة [[السقاطة|ratchet]] في [[الميكرومتر|micrometer]]؟ ولماذا يجب دائمًا إدارة [[الميكرومتر|micrometer]] بواسطة [[السقاطة|ratchet]]؟"
+       },
+       "id": "measuring-5"
+      }
+     ]
+    },
+    {
+     "key": "units",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Convert 6.31 mm to centimetres and to metres.",
+        "ar": "حوّل `6.31 mm` إلى [[السنتيمتر|centimetre]] وإلى [[المتر|metre]]."
+       },
+       "id": "measuring-6"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the SI unit of density?",
+        "ar": "ما وحدة [[الكثافة|density]] في [[النظام الدولي للوحدات|SI]]؟"
+       },
+       "id": "measuring-7"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Convert a density of 2.70 g/cm³ to kg/m³.",
+        "ar": "حوّل [[كثافة|density]] مقدارها `2.70 g/cm³` إلى `kg/m³`."
+       },
+       "id": "measuring-8"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A ball has a volume of 131.5 mm³. Express it in cm³ and in m³.",
+        "ar": "كرة [[حجمها|volume]] `131.5 mm³`. عبّر عنه بوحدة `cm³` وبوحدة `m³`."
+       },
+       "id": "measuring-9"
+      }
+     ]
+    },
+    {
+     "key": "applied",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "On a vernier caliper (least count 0.01 cm), the main-scale reading is 2.3 cm and the 7th vernier line coincides with a main-scale line. What is the reading?",
+        "ar": "في [[القدمة ذات الورنية|vernier caliper]] ([[أقل قراءة|least count]] لها `0.01 cm`)، كانت قراءة [[المسطرة الرئيسية|main scale]] `2.3 cm`، وانطبق الخط 7 من خطوط [[الورنية|vernier scale]] على أحد خطوط [[المسطرة الرئيسية|main scale]]. ما القراءة؟"
+       },
+       "id": "measuring-10"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "On a micrometer, the sleeve shows 6 mm and the 31st thimble division lines up with the horizontal line. What is the reading?",
+        "ar": "في [[الميكرومتر|micrometer]]، تُظهر [[الجلبة|sleeve]] `6 mm`، وينطبق القسم 31 من أقسام [[الأسطوانة الدوارة|thimble]] على [[الخط الأفقي|horizontal line]]. ما القراءة؟"
+       },
+       "id": "measuring-11"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A vernier caliper has a zero error of +0.03 cm. A student reads 2.37 cm. What is the corrected reading? What would it be if the zero error were −0.02 cm?",
+        "ar": "[[قدمة ذات ورنية|vernier caliper]] لها [[خطأ صفري|zero error]] مقداره `+0.03 cm`. قرأ طالب `2.37 cm`. ما [[القراءة المصححة|corrected reading]]؟ وماذا تكون لو كان [[الخطأ الصفري|zero error]] `−0.02 cm`؟"
+       },
+       "id": "measuring-12"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A metal cylinder has diameter 2.00 cm, height 5.00 cm and mass 42.4 g. Find its volume and density. Which metal could it be?",
+        "ar": "أسطوانة معدنية [[قطرها|diameter]] `2.00 cm`، و[[ارتفاعها|height]] `5.00 cm`، و[[كتلتها|mass]] `42.4 g`. أوجد [[حجمها|volume]] و[[كثافتها|density]]. ما الفلز الذي يمكن أن تكون مصنوعة منه؟"
+       },
+       "id": "measuring-13"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A steel ball measures 6.31 mm in diameter on a micrometer. Steel has density 7.8 g/cm³. Find the ball's volume and mass.",
+        "ar": "كرة من [[الصلب|steel]] [[قطرها|diameter]] `6.31 mm` مقيسًا بـ[[الميكرومتر|micrometer]]. [[كثافة|density]] [[الصلب|steel]] `7.8 g/cm³`. أوجد [[حجم|volume]] الكرة و[[كتلتها|mass]]."
+       },
+       "id": "measuring-14"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A wire is about 0.50 mm thick. Compare the percentage error of measuring it with a metre rule (reading error 1 mm) and with a micrometer (reading error 0.01 mm). Which instrument should be used?",
+        "ar": "سلك [[سمكه|thickness]] حوالي `0.50 mm`. قارن بين [[الخطأ النسبي المئوي|percentage error]] عند قياسه بـ[[المسطرة المترية|metre rule]] ([[خطأ القراءة|reading error]] `1 mm`) وعند قياسه بـ[[الميكرومتر|micrometer]] ([[خطأ القراءة|reading error]] `0.01 mm`). أي الجهازين يجب استخدامه؟"
+       },
+       "id": "measuring-15"
+      }
+     ]
+    },
+    {
+     "key": "practical",
+     "note": {
+      "en": "The student uses the apparatus on the bench. The answers below are the marking guide.",
+      "ar": "يستخدم الطالب الأجهزة الموجودة على المنضدة. والإجابات الآتية هي دليل التصحيح."
+     },
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Find the least count of the vernier caliper in front of you. Show how you worked it out.",
+        "ar": "أوجد [[أقل قراءة|least count]] لـ[[القدمة ذات الورنية|vernier caliper]] الموجودة أمامك. ووضّح كيف توصلت إليها."
+       },
+       "id": "measuring-16"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Measure the diameter of the steel ball with the micrometer and write the reading with its unit.",
+        "ar": "قِس [[قطر|diameter]] كرة [[الصلب|steel]] بـ[[الميكرومتر|micrometer]] واكتب القراءة مع وحدتها."
+       },
+       "id": "measuring-17"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Close the jaws of the vernier caliper and check it for zero error. Then measure the inside diameter and the depth of the given beaker (or tube), and give both readings corrected for the zero error.",
+        "ar": "أغلق [[الفكين|jaws]] في [[القدمة ذات الورنية|vernier caliper]] وافحصها لتحديد [[الخطأ الصفري|zero error]]. ثم قس [[القطر الداخلي|inside diameter]] و[[العمق|depth]] للكأس الزجاجية المعطاة (أو الأنبوبة)، واكتب القراءتين بعد تصحيحهما من [[الخطأ الصفري|zero error]]."
+       },
+       "id": "measuring-18"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Close the micrometer with the ratchet and check it for zero error. Then measure the diameter of the given wire at three places along it, turning the micrometer 90° at each place, and give the corrected mean.",
+        "ar": "أغلق [[الميكرومتر|micrometer]] بواسطة [[السقاطة|ratchet]] وافحصه لتحديد [[الخطأ الصفري|zero error]]. ثم قس [[قطر|diameter]] السلك المعطى عند ثلاثة مواضع على طوله، مع تدوير [[الميكرومتر|micrometer]] بزاوية `90°` عند كل موضع، واكتب [[المتوسط|mean]] بعد تصحيحه."
+       },
+       "id": "measuring-19"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": true,
+       "q": {
+        "en": "Find the density of the metal cylinder on your bench using the instruments in front of you.",
+        "ar": "أوجد [[كثافة|density]] الأسطوانة المعدنية الموجودة على منضدتك باستخدام الأجهزة التي أمامك."
+       },
+       "id": "measuring-20"
+      }
+     ]
+    },
+    {
+     "key": "creative",
+     "note": null,
+     "qs": [
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Design a vernier scale with a least count of 0.05 mm on a main scale marked in millimetres.",
+        "ar": "صمّم [[ورنية|vernier scale]] [[أقل قراءة|least count]] لها `0.05 mm` على [[مسطرة رئيسية|main scale]] مدرجة بـ[[المليمترات|millimetres]]."
+       },
+       "id": "measuring-21"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A student reads a micrometer. The sleeve shows 5 mm and the half-millimetre line just after it is also showing; the thimble reads 27. The student writes 5.27 mm. Find the mistake and give the correct reading.",
+        "ar": "يقرأ طالب [[الميكرومتر|micrometer]]. تُظهر [[الجلبة|sleeve]] `5 mm`، ويظهر أيضًا [[خط نصف المليمتر|half-millimetre line]] الذي يليه مباشرة؛ وقراءة [[الأسطوانة الدوارة|thimble]] 27. كتب الطالب `5.27 mm`. حدد الخطأ واكتب القراءة الصحيحة."
+       },
+       "id": "measuring-22"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "You are given an irregular stone, a balance and a measuring cylinder with water. Describe how to find the stone's density.",
+        "ar": "لديك حجر غير منتظم الشكل، و[[ميزان|balance]]، و[[مخبار مدرج|measuring cylinder]] به ماء. صف كيف تعيّن [[كثافة|density]] الحجر."
+       },
+       "id": "measuring-23"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A micrometer has a pitch of 1 mm and 100 thimble divisions. What is its least count? Is it more precise than one with a 0.5 mm pitch and 50 divisions?",
+        "ar": "[[ميكرومتر|micrometer]] [[خطوة اللولب|pitch]] له `1 mm` وعدد أقسام [[الأسطوانة الدوارة|thimble]] فيه 100. ما [[أقل قراءة|least count]] له؟ وهل هو أدق من [[ميكرومتر|micrometer]] [[خطوة اللولب|pitch]] له `0.5 mm` وعدد أقسامه 50؟"
+       },
+       "id": "measuring-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hooke",
+   "title": {
+    "en": "Hooke's Law",
+    "ar": "[[قانون هوك|Hooke's law]]"
+   },
+   "caption": {
+    "en": "Sample data used in the applied questions",
+    "ar": "بيانات نموذجية مستخدمة في الأسئلة التطبيقية"
+   },
+   "table": {
+    "en": [
+     [
+      "Mass m (g)",
+      "50",
+      "100",
+      "150",
+      "200",
+      "250"
+     ],
+     [
+      "Force F = mg (N)",
+      "0.49",
+      "0.98",
+      "1.47",
+      "1.96",
+      "2.45"
+     ],
+     [
+      "Extension x (cm)",
+      "2.0",
+      "4.0",
+      "6.0",
+      "8.0",
+      "10.0"
+     ]
+    ],
+    "ar": [
+     [
+      "[[الكتلة|mass]] `m (g)`",
+      "50",
+      "100",
+      "150",
+      "200",
+      "250"
+     ],
+     [
+      "[[القوة|force]] `F = mg (N)`",
+      "0.49",
+      "0.98",
+      "1.47",
+      "1.96",
+      "2.45"
+     ],
+     [
+      "[[الاستطالة|extension]] `x (cm)`",
+      "2.0",
+      "4.0",
+      "6.0",
+      "8.0",
+      "10.0"
+     ]
+    ]
+   },
+   "cats": [
+    {
+     "key": "recall",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "State Hooke's law.",
+        "ar": "اذكر نص [[قانون هوك|Hooke's law]]."
+       },
+       "id": "hooke-1"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What does the spring constant k tell you about a spring?",
+        "ar": "علامَ يدل [[ثابت الزنبرك|spring constant]] `k` بالنسبة إلى [[الزنبرك|spring]]؟"
+       },
+       "id": "hooke-2"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What is the elastic limit, and what happens if a spring is loaded beyond it?",
+        "ar": "ما المقصود بـ[[حد المرونة|elastic limit]]، وماذا يحدث إذا حُمِّل [[الزنبرك|spring]] بما يتجاوزه؟"
+       },
+       "id": "hooke-3"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Two springs A and B are tested. On a graph of force (y-axis) against extension (x-axis), A's line is steeper. Which spring is stiffer? Why?",
+        "ar": "اختُبر [[زنبركان|springs]] A وB. في [[الرسم البياني|graph]] بين [[القوة|force]] (المحور الرأسي y) و[[الاستطالة|extension]] (المحور الأفقي x)، كان خط A أكثر انحدارًا. أي الزنبركين أكثر صلابة؟ ولماذا؟"
+       },
+       "id": "hooke-4"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A student's graph of extension against load is a straight line that does not pass through the origin. Give a likely reason, and explain whether the value of k is still correct.",
+        "ar": "رسم طالب [[الرسم البياني|graph]] بين [[الاستطالة|extension]] و[[الثقل|load]] فحصل على خط مستقيم لا يمر بنقطة الأصل. اذكر سببًا محتملًا، ووضّح هل تظل قيمة `k` صحيحة أم لا."
+       },
+       "id": "hooke-5"
+      }
+     ]
+    },
+    {
+     "key": "units",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the SI unit of the spring constant?",
+        "ar": "ما وحدة قياس [[ثابت الزنبرك|spring constant]] في [[النظام الدولي للوحدات|SI]]؟"
+       },
+       "id": "hooke-6"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Convert 50 g to kilograms and find its weight (g = 9.8 m/s²).",
+        "ar": "حوّل `50 g` إلى [[الكيلوجرام|kilogram]] واحسب [[الوزن|weight]] المقابل (`g = 9.8 m/s²`)."
+       },
+       "id": "hooke-7"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Express k = 24.5 N/m in N/cm and in dyne/cm.",
+        "ar": "عبّر عن `k = 24.5 N/m` بوحدة `N/cm` وبوحدة `dyne/cm`."
+       },
+       "id": "hooke-8"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A student plots extension x (m) against mass m (kg). What is the unit of the slope, and how is k found from it?",
+        "ar": "رسم طالب [[الرسم البياني|graph]] بين [[الاستطالة|extension]] `x (m)` و[[الكتلة|mass]] `m (kg)`. ما وحدة [[الميل|slope]]، وكيف تُعيَّن `k` منه؟"
+       },
+       "id": "hooke-9"
+      }
+     ]
+    },
+    {
+     "key": "applied",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A 100 g mass stretches a spring by 4.0 cm. Find k.",
+        "ar": "عُلِّقت [[كتلة|mass]] مقدارها `100 g` في [[زنبرك|spring]] فاستطال بمقدار `4.0 cm`. احسب `k`."
+       },
+       "id": "hooke-10"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "For the same spring (k = 24.5 N/m), what mass gives an extension of 5.0 cm?",
+        "ar": "لنفس [[الزنبرك|spring]] (`k = 24.5 N/m`)، ما [[الكتلة|mass]] التي تُحدث [[استطالة|extension]] مقدارها `5.0 cm`؟"
+       },
+       "id": "hooke-11"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Use the sample data table to find the slope of extension against mass, then find k.",
+        "ar": "استخدم جدول البيانات النموذجية لإيجاد [[الميل|slope]] للخط بين [[الاستطالة|extension]] و[[الكتلة|mass]]، ثم أوجد `k`."
+       },
+       "id": "hooke-12"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "How much energy is stored in the spring when it is stretched by 4.0 cm?",
+        "ar": "ما مقدار [[الطاقة|energy]] المختزنة في [[الزنبرك|spring]] عندما يستطيل بمقدار `4.0 cm`؟"
+       },
+       "id": "hooke-13"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A 250 g mass hangs on the spring and is set oscillating. It makes 10 oscillations in 6.35 s. Find k from this and compare it with the static value.",
+        "ar": "عُلِّقت [[كتلة|mass]] مقدارها `250 g` في [[الزنبرك|spring]] وجُعلت تهتز، فعملت 10 [[ذبذبات كاملة|oscillations]] في `6.35 s`. احسب `k` من ذلك، وقارنها بالقيمة الاستاتيكية (الساكنة)."
+       },
+       "id": "hooke-14"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Two identical springs (k = 24.5 N/m each) hold a 200 g mass. Find the extension when they are joined (a) in series, (b) in parallel.",
+        "ar": "[[زنبركان|springs]] متماثلان (`k = 24.5 N/m` لكل منهما) يحملان [[كتلة|mass]] مقدارها `200 g`. احسب [[الاستطالة|extension]] عند توصيلهما (أ) [[على التوالي|in series]]، (ب) [[على التوازي|in parallel]]."
+       },
+       "id": "hooke-15"
+      }
+     ]
+    },
+    {
+     "key": "practical",
+     "note": {
+      "en": "The student uses the apparatus on the bench. The answers below are the marking guide.",
+      "ar": "يستخدم الطالب الأجهزة الموجودة على المنضدة. الإجابات التالية هي نموذج التصحيح."
+     },
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "With no load on the spring, read the position of the pointer on the ruler. How do you avoid parallax error?",
+        "ar": "و[[الزنبرك|spring]] بدون [[ثقل|load]]، اقرأ موضع [[المؤشر|pointer]] على [[المسطرة|ruler]]. كيف تتجنب [[خطأ اختلاف المنظر|parallax error]]؟"
+       },
+       "id": "hooke-16"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Add a 50 g mass, read the new pointer position and work out the extension.",
+        "ar": "أضف [[كتلة|mass]] مقدارها `50 g`، واقرأ موضع [[المؤشر|pointer]] الجديد، واحسب [[الاستطالة|extension]]."
+       },
+       "id": "hooke-17"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Load the spring up to 250 g in 50 g steps, then remove the masses in the same steps, recording the pointer reading each time. Why do we also take readings while unloading?",
+        "ar": "حمّل [[الزنبرك|spring]] حتى `250 g` بخطوات مقدار كل منها `50 g`، ثم أزل [[الأثقال|masses]] بالخطوات نفسها، مع تسجيل قراءة [[المؤشر|pointer]] في كل مرة. لماذا نأخذ القراءات أيضًا أثناء التفريغ (إزالة الأثقال)؟"
+       },
+       "id": "hooke-18"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Plot your readings as a graph and find k from it.",
+        "ar": "ارسم [[الرسم البياني|graph]] لقراءاتك، وأوجد منه `k`."
+       },
+       "id": "hooke-19"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": true,
+       "q": {
+        "en": "Use the spring to find the mass of the unknown object on your bench.",
+        "ar": "استخدم [[الزنبرك|spring]] لتعيين [[كتلة|mass]] الجسم المجهول الموجود على منضدتك."
+       },
+       "id": "hooke-20"
+      }
+     ]
+    },
+    {
+     "key": "creative",
+     "note": null,
+     "qs": [
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A spring is cut into two equal halves. What is the spring constant of each half?",
+        "ar": "قُطع [[زنبرك|spring]] إلى نصفين متساويين. ما [[ثابت الزنبرك|spring constant]] لكل نصف؟"
+       },
+       "id": "hooke-21"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "The same spring is taken to the Moon (g = 1.62 m/s²). Does k change? What extension would a 100 g mass give there?",
+        "ar": "نُقل [[الزنبرك|spring]] نفسه إلى القمر (`g = 1.62 m/s²`). هل تتغير `k`؟ وما [[الاستطالة|extension]] التي تُحدثها [[كتلة|mass]] مقدارها `100 g` هناك؟"
+       },
+       "id": "hooke-22"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Turn this spring into a spring balance that reads in grams. How would you mark the scale?",
+        "ar": "حوّل هذا [[الزنبرك|spring]] إلى [[ميزان زنبركي|spring balance]] يقرأ بالجرام. كيف تضع علامات [[التدريج|scale]]؟"
+       },
+       "id": "hooke-23"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why does the experiment use small masses (tens of grams) and not, say, 5 kg?",
+        "ar": "لماذا تُستخدم في التجربة [[كتل|masses]] صغيرة (عشرات الجرامات) وليس مثلًا `5 kg`؟"
+       },
+       "id": "hooke-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pendulum",
+   "title": {
+    "en": "Simple Pendulum",
+    "ar": "[[البندول البسيط|simple pendulum]]"
+   },
+   "caption": {
+    "en": "Lab data used in the applied questions",
+    "ar": "البيانات المعملية المستخدمة في الأسئلة التطبيقية"
+   },
+   "table": {
+    "en": [
+     [
+      "L (m)",
+      "1.35",
+      "0.90",
+      "0.67",
+      "0.42"
+     ],
+     [
+      "Time for 10 oscillations (s)",
+      "23.0",
+      "18.5",
+      "16.14",
+      "12.5"
+     ],
+     [
+      "T (s)",
+      "2.30",
+      "1.85",
+      "1.614",
+      "1.25"
+     ],
+     [
+      "T² (s²)",
+      "5.29",
+      "3.42",
+      "2.605",
+      "1.5625"
+     ]
+    ],
+    "ar": [
+     [
+      "[[طول البندول|pendulum length]] `L (m)`",
+      "1.35",
+      "0.90",
+      "0.67",
+      "0.42"
+     ],
+     [
+      "[[زمن|time]] 10 [[ذبذبات|oscillations]] `(s)`",
+      "23.0",
+      "18.5",
+      "16.14",
+      "12.5"
+     ],
+     [
+      "[[الزمن الدوري|periodic time]] `T (s)`",
+      "2.30",
+      "1.85",
+      "1.614",
+      "1.25"
+     ],
+     [
+      "`T² (s²)`",
+      "5.29",
+      "3.42",
+      "2.605",
+      "1.5625"
+     ]
+    ]
+   },
+   "cats": [
+    {
+     "key": "recall",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is a simple pendulum?",
+        "ar": "ما المقصود بـ[[البندول البسيط|simple pendulum]]؟"
+       },
+       "id": "pendulum-1"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Define the periodic time T.",
+        "ar": "عرّف [[الزمن الدوري|periodic time]] T."
+       },
+       "id": "pendulum-2"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Does the period depend on (a) the mass of the bob, (b) the amplitude of the swing?",
+        "ar": "هل يعتمد [[الزمن الدوري|period]] على (أ) [[كتلة|mass]] [[كرة البندول|bob]]، (ب) [[السعة (سعة الاهتزاز)|amplitude]]؟"
+       },
+       "id": "pendulum-3"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why must the pendulum be released at a small angle?",
+        "ar": "لماذا يجب إطلاق [[البندول|pendulum]] بـ[[زاوية|angle]] صغيرة؟"
+       },
+       "id": "pendulum-4"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Show how T = 2π√(L/g) is turned into a straight-line graph. What are the axes and what is the slope?",
+        "ar": "وضّح كيف يُحوَّل القانون `T = 2π√(L/g)` إلى [[رسم بياني|graph]] على هيئة خط مستقيم. ما المحوران، وما [[الميل|slope]]؟"
+       },
+       "id": "pendulum-5"
+      }
+     ]
+    },
+    {
+     "key": "units",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the SI unit of g?",
+        "ar": "ما وحدة g في [[النظام الدولي للوحدات|SI]]؟"
+       },
+       "id": "pendulum-6"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the unit of the slope of the T² against L graph?",
+        "ar": "ما وحدة [[ميل|slope]] [[الرسم البياني|graph]] بين `T²` و`L`؟"
+       },
+       "id": "pendulum-7"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Show that √(L/g) has the unit of time.",
+        "ar": "بيّن أن `√(L/g)` له وحدة الزمن."
+       },
+       "id": "pendulum-8"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A string is 135 cm long and the bob's diameter is 4.0 cm. What length L, in metres, goes into the rule?",
+        "ar": "[[طول|length]] الخيط `135 cm` و[[قطر|diameter]] [[كرة البندول|bob]] `4.0 cm`. ما [[الطول|length]] L بوحدة [[المتر|metre]] الذي يُعوَّض به في القانون؟"
+       },
+       "id": "pendulum-9"
+      }
+     ]
+    },
+    {
+     "key": "applied",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A pendulum makes 10 oscillations in 23 s. Find T and T².",
+        "ar": "يعمل [[بندول|pendulum]] 10 [[ذبذبات كاملة|oscillations]] في `23 s`. أوجد `T` و`T²`."
+       },
+       "id": "pendulum-10"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "If the length of a pendulum is made four times longer, what happens to its period?",
+        "ar": "إذا زيد [[طول|length]] [[البندول|pendulum]] إلى أربعة أمثاله، فماذا يحدث لـ[[زمنه الدوري|period]]؟"
+       },
+       "id": "pendulum-11"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "With L = 1.35 m and T = 2.3 s, calculate g.",
+        "ar": "إذا كان `L = 1.35 m` و`T = 2.3 s`، احسب g."
+       },
+       "id": "pendulum-12"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What length gives a period of exactly 2 s (a \"seconds pendulum\")? Take g = 9.8 m/s².",
+        "ar": "ما [[الطول|length]] الذي يعطي [[زمنًا دوريًا|period]] قدره `2 s` تمامًا («[[بندول الثواني|seconds pendulum]]»)؟ اعتبر `g = 9.8 m/s²`."
+       },
+       "id": "pendulum-13"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Using the lab data table, plot T² against L. The slope is about 4.0 s²/m. Find g and its percentage error from 9.8 m/s².",
+        "ar": "باستخدام جدول البيانات المعملية، ارسم [[الرسم البياني|graph]] بين `T²` و`L`. [[الميل|slope]] حوالي `4.0 s²/m`. أوجد g و[[الخطأ النسبي المئوي|percentage error]] فيها بالنسبة إلى `9.8 m/s²`."
+       },
+       "id": "pendulum-14"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Working out g from each row on its own gives 10.1 to 10.6 m/s², but the graph gives 9.87 m/s². Why is the graph better?",
+        "ar": "حساب g من كل صف على حدة يعطي من `10.1` إلى `10.6 m/s²`، بينما يعطي [[الرسم البياني|graph]] `9.87 m/s²`. لماذا تكون طريقة [[الرسم البياني|graph]] أفضل؟"
+       },
+       "id": "pendulum-15"
+      }
+     ]
+    },
+    {
+     "key": "practical",
+     "note": {
+      "en": "The student uses the apparatus on the bench. The answers below are the marking guide.",
+      "ar": "يستخدم الطالب الأجهزة الموجودة على الطاولة. الإجابات التالية هي نموذج تقدير الدرجات."
+     },
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Measure the length of the pendulum in front of you. Where do you measure to?",
+        "ar": "قِس [[طول|length]] [[البندول|pendulum]] الموجود أمامك. إلى أي نقطة تقيس؟"
+       },
+       "id": "pendulum-16"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Pull the bob aside by a small angle, release it and time 10 oscillations. Find T. Why time 10 and not 1?",
+        "ar": "أزِح [[كرة البندول|bob]] جانبًا بـ[[زاوية|angle]] صغيرة، ثم اتركها وعيّن زمن 10 [[ذبذبات كاملة|oscillations]]. أوجد T. لماذا نقيس زمن 10 [[ذبذبات|oscillations]] وليس 1 فقط؟"
+       },
+       "id": "pendulum-17"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Measure the diameter of the bob with the vernier caliper and use it to correct the length you measured.",
+        "ar": "قِس [[قطر|diameter]] [[كرة البندول|bob]] باستخدام [[القدمة ذات الورنية|vernier caliper]]، واستخدمه لتصحيح [[الطول|length]] الذي قسته."
+       },
+       "id": "pendulum-18"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why should you start and stop the stopwatch when the bob passes its lowest point, not at the end of the swing?",
+        "ar": "لماذا يجب تشغيل [[ساعة الإيقاف|stopwatch]] وإيقافها عند مرور [[كرة البندول|bob]] بأدنى نقطة في مسارها، وليس عند نهاية التأرجح؟"
+       },
+       "id": "pendulum-19"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": true,
+       "q": {
+        "en": "Find g using the pendulum in front of you by the graph method.",
+        "ar": "عيّن g باستخدام [[البندول|pendulum]] الموجود أمامك بطريقة [[الرسم البياني|graph]]."
+       },
+       "id": "pendulum-20"
+      }
+     ]
+    },
+    {
+     "key": "creative",
+     "note": null,
+     "qs": [
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What would the period of a 1 m pendulum be on the Moon (g = 1.62 m/s²)? Compare it with Earth.",
+        "ar": "ما [[الزمن الدوري|period]] لـ[[بندول|pendulum]] [[طوله|length]] `1 m` على سطح القمر (`g = 1.62 m/s²`)؟ قارنه بقيمته على الأرض."
+       },
+       "id": "pendulum-21"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "A student lets the bob move in a small circle (an ellipse) instead of swinging in one plane. Why is this a problem, and how do you avoid it?",
+        "ar": "ترك طالب [[كرة البندول|bob]] تتحرك في دائرة صغيرة (قطع ناقص) بدلًا من التأرجح في مستوى واحد. لماذا يُعد هذا مشكلة، وكيف تتجنبها؟"
+       },
+       "id": "pendulum-22"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A pendulum clock keeps good time in winter but runs slow in summer. Explain why, and how to fix it.",
+        "ar": "ساعة ذات [[بندول|pendulum]] تضبط الوقت جيدًا في الشتاء لكنها تتأخر في الصيف. فسّر السبب، وكيف يمكن إصلاح ذلك."
+       },
+       "id": "pendulum-23"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why does a longer pendulum give a more accurate value of g?",
+        "ar": "لماذا يعطي [[البندول|pendulum]] الأطول قيمة أدق لـ g؟"
+       },
+       "id": "pendulum-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capacitors",
+   "title": {
+    "en": "Capacitors and Dielectric Constant",
+    "ar": "[[المكثفات|Capacitors]] و[[ثابت العزل|Dielectric Constant]]"
+   },
+   "caption": null,
+   "table": null,
+   "cats": [
+    {
+     "key": "recall",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Define capacitance.",
+        "ar": "عرّف [[سعة المكثف|capacitance]]."
+       },
+       "id": "capacitors-1"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Define the dielectric constant (relative permittivity) εr.",
+        "ar": "عرّف [[ثابت العزل (السماحية النسبية)|dielectric constant (relative permittivity)]] `εr`."
+       },
+       "id": "capacitors-2"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why does putting a dielectric between the plates increase the capacitance?",
+        "ar": "لماذا يؤدي وضع [[مادة عازلة|dielectric]] بين [[اللوحين|plates]] إلى زيادة [[سعة المكثف|capacitance]]؟"
+       },
+       "id": "capacitors-3"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Write the rule for a parallel-plate capacitor and name the three things that affect its capacitance.",
+        "ar": "اكتب العلاقة الخاصة بـ[[المكثف متوازي اللوحين|parallel-plate capacitor]] واذكر العوامل الثلاثة التي تؤثر في [[سعته|capacitance]]."
+       },
+       "id": "capacitors-4"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Air has εr ≈ 1, but water has εr ≈ 80. Explain the difference.",
+        "ar": "[[الهواء|air]] له `εr ≈ 1`، بينما [[الماء|water]] له `εr ≈ 80`. فسّر هذا الاختلاف."
+       },
+       "id": "capacitors-5"
+      }
+     ]
+    },
+    {
+     "key": "units",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the SI unit of capacitance? Write it in terms of other units.",
+        "ar": "ما وحدة [[سعة المكثف|capacitance]] في [[النظام الدولي للوحدات|SI]]؟ اكتبها بدلالة وحدات أخرى."
+       },
+       "id": "capacitors-6"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Give the value and unit of ε₀. What is the unit of εr?",
+        "ar": "اذكر قيمة `ε₀` ووحدتها. وما وحدة `εr`؟"
+       },
+       "id": "capacitors-7"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Convert 885 pF to nF, μF and F.",
+        "ar": "حوّل `885 pF` إلى `nF` و`μF` و`F`."
+       },
+       "id": "capacitors-8"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Square plates have sides of 20 cm and are 2 mm apart. Write A and d in SI units.",
+        "ar": "[[لوحان|plates]] مربعان طول ضلع كل منهما `20 cm` والمسافة بينهما `2 mm`. اكتب `A` و`d` بوحدات [[النظام الدولي للوحدات|SI]]."
+       },
+       "id": "capacitors-9"
+      }
+     ]
+    },
+    {
+     "key": "applied",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A capacitor reads 177 pF with air and 708 pF with a slab filling the gap. Find εr of the slab.",
+        "ar": "قراءة [[مكثف|capacitor]] `177 pF` و[[الهواء|air]] بين [[لوحيه|plates]]، و`708 pF` عندما تملأ [[شريحة|slab]] الفراغ بينهما. أوجد `εr` لـ[[الشريحة|slab]]."
+       },
+       "id": "capacitors-10"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A capacitor stores 6 × 10⁻⁹ C at 12 V. Find its capacitance.",
+        "ar": "[[مكثف|capacitor]] يختزن `6 × 10⁻⁹ C` عند `12 V`. أوجد [[سعته|capacitance]]."
+       },
+       "id": "capacitors-11"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Find the air capacitance of plates with A = 0.04 m² and d = 2 mm.",
+        "ar": "أوجد [[سعة المكثف|capacitance]] و[[الهواء|air]] بين [[اللوحين|plates]]، إذا كان `A = 0.04 m²` و`d = 2 mm`."
+       },
+       "id": "capacitors-12"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Glass (εr = 5) now fills the gap of the capacitor in Q12. Find the new capacitance and the charge it stores at 12 V.",
+        "ar": "يملأ الآن [[الزجاج|glass]] (`εr = 5`) الفراغ في [[المكثف|capacitor]] الوارد في السؤال 12. أوجد [[سعة المكثف|capacitance]] الجديدة و[[الشحنة|charge]] التي يختزنها عند `12 V`."
+       },
+       "id": "capacitors-13"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "With the slab in place, a student varies d and plots C against 1/d. The slope is 2.0 × 10⁻¹³ F·m and A = 0.01 m². Find εr.",
+        "ar": "مع وجود [[الشريحة|slab]] في مكانها، يغيّر طالب `d` ويرسم [[الرسم البياني|graph]] لـ`C` مقابل `1/d`. [[الميل|slope]] يساوي `2.0 × 10⁻¹³ F·m` و`A = 0.01 m²`. أوجد `εr`."
+       },
+       "id": "capacitors-14"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "An air capacitor is charged and then disconnected from the battery. A slab with εr = 4 is pushed in. What happens to Q, C, V and the stored energy?",
+        "ar": "يُشحن [[مكثف|capacitor]] عازله [[الهواء|air]] ثم يُفصل عن [[البطارية|battery]]. تُدفع بداخله [[شريحة|slab]] لها `εr = 4`. ماذا يحدث لكل من `Q` و`C` و`V` و[[الطاقة المختزنة|stored energy]]؟"
+       },
+       "id": "capacitors-15"
+      }
+     ]
+    },
+    {
+     "key": "practical",
+     "note": {
+      "en": "The student uses the apparatus on the bench. The answers below are the marking guide.",
+      "ar": "يستخدم الطالب [[الأجهزة|apparatus]] الموجودة على المنضدة. الإجابات التالية هي دليل التصحيح."
+     },
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Measure the sides of one plate and calculate its area in m².",
+        "ar": "قِس ضلعي [[لوح|plate]] واحد واحسب [[مساحته|area]] بوحدة `m²`."
+       },
+       "id": "capacitors-16"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Measure the thickness of the dielectric slab. Which instrument do you use, and why?",
+        "ar": "قِس سُمك [[شريحة المادة العازلة|dielectric slab]]. ما [[أداة القياس|instrument]] التي تستخدمها، ولماذا؟"
+       },
+       "id": "capacitors-17"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Connect the capacitance meter and record C with air between the plates, then with the slab. What must you make sure of when the slab is in?",
+        "ar": "وصّل [[جهاز قياس السعة|capacitance meter]] وسجّل `C` و[[الهواء|air]] بين [[اللوحين|plates]]، ثم مع وجود [[الشريحة|slab]]. ما الذي يجب أن تتأكد منه عند وضع [[الشريحة|slab]]؟"
+       },
+       "id": "capacitors-18"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Repeat the measurement for the other slabs on the bench. Which material has the largest dielectric constant?",
+        "ar": "كرر القياس لباقي [[الشرائح|slabs]] الموجودة على المنضدة. أي المواد لها أكبر [[ثابت عزل|dielectric constant]]؟"
+       },
+       "id": "capacitors-19"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": true,
+       "q": {
+        "en": "Find εr of the given slab in two ways: (a) the ratio C/C₀, (b) from C = εr ε₀ A/d using your measured A and d. Compare the two and explain any difference.",
+        "ar": "أوجد `εr` لـ[[الشريحة|slab]] المعطاة بطريقتين: (a) النسبة `C/C₀`، (b) من `C = εr ε₀ A/d` باستخدام `A` و`d` اللتين قستهما. قارن بين القيمتين وفسّر أي اختلاف بينهما."
+       },
+       "id": "capacitors-20"
+      }
+     ]
+    },
+    {
+     "key": "creative",
+     "note": null,
+     "qs": [
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why should you discharge the plates (touch them together or short them) before each measurement?",
+        "ar": "لماذا يجب [[تفريغ|discharge]] [[اللوحين|plates]] (بتلامسهما معًا أو بعمل [[دائرة قصر|short circuit]] بينهما) قبل كل قياس؟"
+       },
+       "id": "capacitors-21"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "The plate separation is doubled and a slab with εr = 2 is put in to fill the new gap. What happens to the capacitance?",
+        "ar": "تُضاعَف [[المسافة الفاصلة بين اللوحين|plate separation]] وتوضع [[شريحة|slab]] لها `εr = 2` لتملأ الفراغ الجديد. ماذا يحدث لـ[[سعة المكثف|capacitance]]؟"
+       },
+       "id": "capacitors-22"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Use the idea of this experiment to design a sensor that measures the water level in a tank.",
+        "ar": "استخدم فكرة هذه التجربة لتصميم [[مستشعر|sensor]] يقيس [[مستوى الماء|water level]] في خزان."
+       },
+       "id": "capacitors-23"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Real capacitors use a very thin dielectric and roll their plates into a cylinder. Why?",
+        "ar": "تستخدم [[المكثفات|capacitors]] الحقيقية [[مادة عازلة|dielectric]] رقيقة جدًا، وتُلف [[ألواحها|plates]] على شكل أسطوانة. لماذا؟"
+       },
+       "id": "capacitors-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viscosity",
+   "title": {
+    "en": "Viscosity",
+    "ar": "[[اللزوجة|Viscosity]]"
+   },
+   "caption": {
+    "en": "Lab data used in the applied questions",
+    "ar": "بيانات المعمل المستخدمة في الأسئلة التطبيقية"
+   },
+   "table": {
+    "en": [
+     [
+      "Ball",
+      "D (cm)",
+      "r (cm)",
+      "r² (cm²)",
+      "d (cm)",
+      "t (s)",
+      "v (cm/s)"
+     ],
+     [
+      "1",
+      "0.48",
+      "0.24",
+      "0.0576",
+      "20",
+      "1.92",
+      "10.42"
+     ],
+     [
+      "2",
+      "0.40",
+      "0.20",
+      "0.0400",
+      "20",
+      "2.16",
+      "9.26"
+     ],
+     [
+      "3",
+      "0.304",
+      "0.152",
+      "0.0231",
+      "20",
+      "5.31",
+      "3.77"
+     ]
+    ],
+    "ar": [
+     [
+      "الكرة",
+      "D (cm)",
+      "r (cm)",
+      "r² (cm²)",
+      "d (cm)",
+      "t (s)",
+      "v (cm/s)"
+     ],
+     [
+      "1",
+      "0.48",
+      "0.24",
+      "0.0576",
+      "20",
+      "1.92",
+      "10.42"
+     ],
+     [
+      "2",
+      "0.40",
+      "0.20",
+      "0.0400",
+      "20",
+      "2.16",
+      "9.26"
+     ],
+     [
+      "3",
+      "0.304",
+      "0.152",
+      "0.0231",
+      "20",
+      "5.31",
+      "3.77"
+     ]
+    ]
+   },
+   "cats": [
+    {
+     "key": "recall",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Define viscosity.",
+        "ar": "عرّف [[اللزوجة|viscosity]]."
+       },
+       "id": "viscosity-1"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Name the three forces acting on a ball falling through glycerin, and give the direction of each.",
+        "ar": "اذكر القوى الثلاث المؤثرة على كرة تسقط خلال [[الجلسرين|glycerin]]، وحدد اتجاه كل منها."
+       },
+       "id": "viscosity-2"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What is terminal velocity, and when does the ball reach it?",
+        "ar": "ما [[السرعة الحدية|terminal velocity]]، ومتى تصل إليها الكرة؟"
+       },
+       "id": "viscosity-3"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why is the first timing mark placed some distance below the surface of the liquid?",
+        "ar": "لماذا توضع علامة التوقيت الأولى على مسافة أسفل سطح السائل؟"
+       },
+       "id": "viscosity-4"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Starting from the force balance, derive η = (2/9)(r²/v)(ρs − ρL)g.",
+        "ar": "انطلاقًا من اتزان القوى، استنتج العلاقة `η = (2/9)(r²/v)(ρs − ρL)g`."
+       },
+       "id": "viscosity-5"
+      }
+     ]
+    },
+    {
+     "key": "units",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the SI unit of viscosity?",
+        "ar": "ما وحدة قياس [[اللزوجة|viscosity]] في [[النظام الدولي للوحدات|SI]]؟"
+       },
+       "id": "viscosity-6"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "What is the cgs unit of viscosity? Express 0.796 Pa·s in it.",
+        "ar": "ما وحدة قياس [[اللزوجة|viscosity]] في [[النظام السنتيمتري الجرامي الثاني|cgs system]]؟ عبّر عن `0.796 Pa·s` بهذه الوحدة."
+       },
+       "id": "viscosity-7"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "The slope of the r² against v graph is 5.556 × 10⁻³ cm·s. Convert it to m·s.",
+        "ar": "[[ميل|slope]] [[الرسم البياني|graph]] بين `r²` و `v` يساوي `5.556 × 10⁻³ cm·s`. حوّله إلى `m·s`."
+       },
+       "id": "viscosity-8"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Convert the density of iron, 7.8 g/cm³, to kg/m³.",
+        "ar": "حوّل [[كثافة|density]] [[الحديد|iron]]، `7.8 g/cm³`، إلى `kg/m³`."
+       },
+       "id": "viscosity-9"
+      }
+     ]
+    },
+    {
+     "key": "applied",
+     "note": null,
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "A ball falls the 20 cm between the marks in 1.92 s. Find its velocity.",
+        "ar": "تقطع كرة المسافة `20 cm` بين العلامتين في `1.92 s`. أوجد [[سرعتها|velocity]]."
+       },
+       "id": "viscosity-10"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": false,
+       "q": {
+        "en": "Ball 3 has diameter 0.304 cm. Find r and r².",
+        "ar": "[[قطر|diameter]] الكرة 3 يساوي `0.304 cm`. أوجد `r` و `r²`."
+       },
+       "id": "viscosity-11"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Calculate η from ball 1 alone (r = 0.24 cm, v = 10.42 cm/s).",
+        "ar": "احسب `η` من الكرة 1 وحدها (`r = 0.24 cm`، `v = 10.42 cm/s`)."
+       },
+       "id": "viscosity-12"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "If a ball of twice the radius is used, what happens to its terminal velocity and to the time it takes to fall between the marks?",
+        "ar": "إذا استُخدمت كرة [[نصف قطرها|radius]] ضعف [[نصف القطر|radius]] الأصلي، فماذا يحدث لـ[[سرعتها الحدية|terminal velocity]] وللزمن الذي تستغرقه في السقوط بين العلامتين؟"
+       },
+       "id": "viscosity-13"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "From the graph of r² against v, two points give slope = (0.055 − 0.005) ÷ (10 − 1) cm·s. Find η.",
+        "ar": "من [[الرسم البياني|graph]] بين `r²` و `v`، تعطي نقطتان [[الميل|slope]] = `(0.055 − 0.005) ÷ (10 − 1) cm·s`. أوجد `η`."
+       },
+       "id": "viscosity-14"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "Find the terminal velocity of an iron ball of radius 1 mm in glycerin with η = 0.80 Pa·s.",
+        "ar": "أوجد [[السرعة الحدية|terminal velocity]] لكرة من [[الحديد|iron]] [[نصف قطرها|radius]] `1 mm` تسقط في [[الجلسرين|glycerin]] حيث `η = 0.80 Pa·s`."
+       },
+       "id": "viscosity-15"
+      }
+     ]
+    },
+    {
+     "key": "practical",
+     "note": {
+      "en": "The student uses the apparatus on the bench. The answers below are the marking guide.",
+      "ar": "يستخدم الطالب الأجهزة الموجودة على المنضدة. الإجابات أدناه هي دليل التصحيح."
+     },
+     "qs": [
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Measure the diameter of the given ball with the micrometer and write its radius in metres.",
+        "ar": "قِس [[قطر|diameter]] الكرة المعطاة باستخدام [[الميكرومتر|micrometer]]، واكتب [[نصف قطرها|radius]] بوحدة [[المتر|metre]]."
+       },
+       "id": "viscosity-16"
+      },
+      {
+       "lv": "easy",
+       "m": 1,
+       "g": true,
+       "q": {
+        "en": "Measure the distance between the two marks on the tube.",
+        "ar": "قِس المسافة بين العلامتين على الأنبوبة."
+       },
+       "id": "viscosity-17"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Why must the ball be dropped along the middle of the tube, not near the wall?",
+        "ar": "لماذا يجب إسقاط الكرة في منتصف الأنبوبة، وليس بالقرب من جدارها؟"
+       },
+       "id": "viscosity-18"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": true,
+       "q": {
+        "en": "Drop a ball, time its fall between the marks three times (with three balls of the same size), and find the mean velocity. How do you avoid parallax at the marks?",
+        "ar": "أسقط كرة، وعيّن زمن سقوطها بين العلامتين ثلاث مرات (باستخدام ثلاث كرات لها نفس الحجم)، ثم أوجد [[متوسط|mean]] [[السرعة|velocity]]. كيف تتجنب [[خطأ اختلاف المنظر|parallax error]] عند العلامتين؟"
+       },
+       "id": "viscosity-19"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": true,
+       "q": {
+        "en": "Using two balls of different sizes on the bench, find η and check that r² is proportional to v.",
+        "ar": "باستخدام كرتين مختلفتين في الحجم موجودتين على المنضدة، أوجد `η` وتحقق من أن `r²` يتناسب طرديًا مع `v`."
+       },
+       "id": "viscosity-20"
+      }
+     ]
+    },
+    {
+     "key": "creative",
+     "note": null,
+     "qs": [
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "What happens to the viscosity of glycerin when it is warmed? Explain.",
+        "ar": "ماذا يحدث لـ[[لزوجة|viscosity]] [[الجلسرين|glycerin]] عند تسخينه؟ فسّر."
+       },
+       "id": "viscosity-21"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "Give one everyday example where viscosity matters and say why.",
+        "ar": "اذكر مثالًا واحدًا من الحياة اليومية تكون فيه [[اللزوجة|viscosity]] مهمة، ووضّح السبب."
+       },
+       "id": "viscosity-22"
+      },
+      {
+       "lv": "hard",
+       "m": 3,
+       "g": false,
+       "q": {
+        "en": "A plastic ball lighter than the liquid (ρL > ρs) is released at the bottom of the tube. Describe its motion and write the rule for η.",
+        "ar": "كرة بلاستيكية أخف من السائل (`ρL > ρs`) تُترك عند قاع الأنبوبة. صف حركتها واكتب العلاقة الخاصة بـ `η`."
+       },
+       "id": "viscosity-23"
+      },
+      {
+       "lv": "medium",
+       "m": 2,
+       "g": false,
+       "q": {
+        "en": "The velocity depends on the ball's radius, so why doesn't the viscosity depend on it?",
+        "ar": "تعتمد [[السرعة|velocity]] على [[نصف قطر|radius]] الكرة، فلماذا لا تعتمد [[اللزوجة|viscosity]] عليه؟"
+       },
+       "id": "viscosity-24"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
